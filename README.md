@@ -13,7 +13,7 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 | Project | What it is | Framework and main packages |
 | --- | --- | --- |
 | [Wellbeing](https://wellbeing-inky.vercel.app) | Wellbeing platform: articles, experts, member accounts, paid plans and an AI assistant | Next.js 16, Hono, Drizzle, Better Auth, Supabase (storage), Stripe, AI SDK + xAI Grok, PostHog, Three.js |
-| [The Holistic Recursivity](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase | Next.js 16 + Expo (React Native), Hono, Drizzle, Better Auth, Supabase, Stripe, AI SDK + OpenAI, Three.js |
+| [Recursive](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase | Next.js 16 + Expo (React Native), Hono, Drizzle, Better Auth, Supabase, Stripe, AI SDK + OpenAI, Three.js |
 | [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective | Next.js 16, Hono, Drizzle, Better Auth, AI SDK + OpenAI, Three.js |
 | [Portfolio](https://www.dicrescenzo.org) | My portfolio in four languages (FR, EN, HI, AR), with its own admin panel | Next.js 16, React 19, Tailwind CSS 4, shadcn/ui, Supabase, Resend |
 
