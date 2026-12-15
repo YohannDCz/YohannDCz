@@ -1,16 +1,26 @@
 # Hi, I'm Yohann 👋
 
-Developer working across web and mobile: React, Next.js, React Native, Flutter, PHP and Python.
+Full-stack developer working across web and mobile: Next.js, React Native (Expo), Flutter, PHP and Python.
 
 🌐 **Portfolio:** [www.dicrescenzo.org](https://www.dicrescenzo.org)
 
 ---
 
-## Projects you can try online
+## Main projects
+
+Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarter** monorepo: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
+
+| Project | What it is | Framework and main packages |
+| --- | --- | --- |
+| [Wellbeing](https://wellbeing-inky.vercel.app) | Wellbeing platform: articles, experts, member accounts, paid plans and an AI assistant | Next.js 16, Hono, Drizzle, Better Auth, Supabase (storage), Stripe, AI SDK + xAI Grok, PostHog, Three.js |
+| [The Holistic Recursivity](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase | Next.js 16 + Expo (React Native), Hono, Drizzle, Better Auth, Supabase, Stripe, AI SDK + OpenAI, Three.js |
+| [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective | Next.js 16, Hono, Drizzle, Better Auth, AI SDK + OpenAI, Three.js |
+| [Portfolio](https://www.dicrescenzo.org) | My portfolio in four languages (FR, EN, HI, AR), with its own admin panel | Next.js 16, React 19, Tailwind CSS 4, shadcn/ui, Supabase, Resend |
+
+## Smaller projects you can try online
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Portfolio](https://www.dicrescenzo.org) | My current portfolio site, with its own admin panel | Next.js, Supabase |
 | [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | Cocktail browser with search, filters and favourites | React Native (Expo) |
 | [Garage V. Parrot](https://garage-dun.vercel.app) | Garage app: cars for sale, services, reviews, admin | Flutter, Supabase |
 | [StickerSmash](https://sticker-smash-reactnative.vercel.app) | Pick a photo, add stickers, save it | React Native (Expo) |
