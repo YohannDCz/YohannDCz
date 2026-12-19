@@ -45,3 +45,160 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 | The Chuck Game | A role-playing game in the terminal | Python |
 
 Most of these were cleaned up, updated and given tests in December 2026.
+
+---
+
+## Project status
+
+Where each project stands across the six phases of its life: **Drive → Docs → Design → Develop → Database → Deploy**. Each phase is split into ordered steps, detailed in the tables below. Percentages count a done step as 1 and a partial step as ½, and leave out steps that don't apply.
+
+✅ done · 🟡 partly done · ❌ set up but failing · ⬜ not yet · ➖ doesn't apply
+
+| Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Recursive](https://recursive.gold) | 92% | 83% | 86% | 88% | 90% | 83% | **87%** |
+| [Singularity](https://singularity.blue) | 33% | 83% | 86% | 56% | 90% | 90% | **72%** |
+| [Wellbeing](https://www.wellbeing.pink) | 33% | 50% | 86% | 75% | 100% | 83% | **71%** |
+| [Portfolio](https://www.dicrescenzo.org) | 75% | 67% | 71% | 56% | 90% | 60% | **69%** |
+| Binko | 67% | 58% | 57% | 88% | 90% | 50% | **69%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | 33% | 50% | 29% | 56% | 70% | 60% | **49%** |
+| [Social View](https://facebook-php.vercel.app) | 33% | 50% | 14% | 44% | 60% | 60% | **42%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | 17% | 0% | 57% | 25% | ➖ | 40% | **28%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | 42% | 60% | 64% | 56% | ➖ | 50% | **55%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | 42% | 80% | 20% | 50% | ➖ | 60% | **50%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | 42% | 60% | 21% | 50% | ➖ | 60% | **45%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | 75% | 92% | 57% | 19% | 50% | 42% | **54%** |
+
+<details>
+<summary><b>🧭 Drive</b>: Steer the project, from the idea to shipped versions.</summary>
+
+Steps, in order: **1. Vision** (pitch and goal) → **2. Specs** (written requirements) → **3. Backlog** (list of tasks) → **4. Roadmap** (milestones and dates) → **5. PR flow** (work lands through pull requests) → **6. Changelog** (history of versions)
+
+| Project | 1. Vision | 2. Specs | 3. Backlog | 4. Roadmap | 5. PR flow | 6. Changelog |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Singularity | ✅ | ⬜ | ⬜ | ⬜ | ✅ | ⬜ |
+| Wellbeing | 🟡 | 🟡 | ⬜ | ⬜ | ✅ | ⬜ |
+| Portfolio | ✅ | 🟡 | ✅ | ⬜ | ✅ | ✅ |
+| Binko | ✅ | 🟡 | ✅ | ⬜ | ✅ | 🟡 |
+| Taillé d'or | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
+| Social View | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
+| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ✅ |
+| Cocktaylz | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
+| Forest Run | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
+| macOS Ventura | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
+| Wordy | ✅ | ✅ | ✅ | ⬜ | 🟡 | ✅ |
+
+</details>
+
+<details>
+<summary><b>📚 Docs</b>: Explain the project to users, contributors and AI agents.</summary>
+
+Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Data / API** (schema, endpoints, data sources) → **5. AI guide** (CLAUDE.md / AGENTS.md) → **6. License** (terms of use)
+
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Data / API | 5. AI guide | 6. License |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ | ⬜ | ✅ | ✅ |
+| Wellbeing | 🟡 | 🟡 | ⬜ | ⬜ | ✅ | ✅ |
+| Portfolio | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ |
+| Binko | ✅ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Cocktaylz | ✅ | ✅ | ✅ | ➖ | ⬜ | ⬜ |
+| Forest Run | ✅ | ✅ | ✅ | ➖ | ⬜ | ✅ |
+| macOS Ventura | ✅ | ✅ | ✅ | ➖ | ⬜ | ⬜ |
+| Wordy | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 |
+
+</details>
+
+<details>
+<summary><b>🎨 Design</b>: Decide how it looks and feels, before and while it is built.</summary>
+
+Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours, type, spacing) → **3. UI kit** (reusable components) → **4. Responsive** (phone to desktop) → **5. Theming** (light and dark modes) → **6. A11y** (accessibility) → **7. i18n** (several languages)
+
+| Project | 1. Mockups | 2. Tokens | 3. UI kit | 4. Responsive | 5. Theming | 6. A11y | 7. i18n |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Singularity | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Portfolio | ⬜ | 🟡 | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Binko | ⬜ | ✅ | 🟡 | ✅ | 🟡 | ⬜ | ✅ |
+| Taillé d'or | ⬜ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
+| Social View | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Kanban | ✅ | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Cocktaylz | ⬜ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Forest Run | ⬜ | ⬜ | ➖ | 🟡 | ➖ | 🟡 | ⬜ |
+| macOS Ventura | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
+| Wordy | ⬜ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
+
+</details>
+
+<details>
+<summary><b>🛠️ Develop</b>: Write the code, then make it reliable.</summary>
+
+Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, formatter, type checks) → **3. Debug** (logging, error handling, debug tools) → **4. Refactor** (clean-up passes) → **5. Unit** (unit tests) → **6. Integration** (tests across modules, API or database) → **7. E2E** (end-to-end tests in a browser or device) → **8. Coverage** (coverage threshold)
+
+| Project | 1. Code | 2. Lint & types | 3. Debug | 4. Refactor | 5. Unit | 6. Integration | 7. E2E | 8. Coverage |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
+| Singularity | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ⬜ | ✅ | ⬜ |
+| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | ⬜ |
+| Portfolio | ✅ | 🟡 | ⬜ | 🟡 | ✅ | ✅ | ⬜ | 🟡 |
+| Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Taillé d'or | ✅ | ✅ | ⬜ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Social View | ✅ | ⬜ | ⬜ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Kanban | ✅ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| Cocktaylz | ✅ | ✅ | ⬜ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Forest Run | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
+| macOS Ventura | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
+| Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+</details>
+
+<details>
+<summary><b>🗄️ Database</b>: Model, change and protect the data.</summary>
+
+Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned changes) → **3. Seeds** (demo or starter data) → **4. Access rules** (roles, RLS, auth checks) → **5. Hosted** (managed database online)
+
+| Project | 1. Schema | 2. Migrations | 3. Seeds | 4. Access rules | 5. Hosted |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ |
+| Binko | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Taillé d'or | ✅ | 🟡 | ✅ | 🟡 | 🟡 |
+| Social View | ✅ | ⬜ | ✅ | 🟡 | 🟡 |
+| Kanban | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Cocktaylz | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Forest Run | ➖ | ➖ | ➖ | ➖ | ➖ |
+| macOS Ventura | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ |
+
+</details>
+
+<details>
+<summary><b>🚀 Deploy</b>: Ship it and keep it running.</summary>
+
+Steps, in order: **1. Build** (production build) → **2. CI** (tests run on every push) → **3. Hosting** (live online) → **4. Domain** (custom domain) → **5. Monitoring** (errors and analytics) → **6. Stores** (App Store / Play Store)
+
+| Project | 1. Build | 2. CI | 3. Hosting | 4. Domain | 5. Monitoring | 6. Stores |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 |
+| Singularity | ✅ | ✅ | ✅ | ✅ | 🟡 | ➖ |
+| Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
+| Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
+| Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
+| Taillé d'or | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Social View | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Kanban | ✅ | ⬜ | ✅ | ⬜ | ⬜ | ➖ |
+| Cocktaylz | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| Forest Run | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| macOS Ventura | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
+
+</details>
+
+_Filled in from what each repository contains (docs, tests, CI workflows, migrations, deploy config) and from the live sites, as of December 2026._
