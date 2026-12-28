@@ -6,6 +6,39 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
+## To do next
+
+_Updated on 28 December 2026. Each task starts with its phase: Drive, Docs, Design, Develop, Database or Deploy. The main projects move forward every week, the others every month._
+
+**Recursive**
+- [ ] 🛠️ Develop: make the browser tests of the experience menu pass again
+- [ ] 📚 Docs: finish and merge the architecture, API and data pages
+
+**Singularity**
+- [ ] 🎨 Design: make the home page text easy to read over the spheres
+- [ ] 🚀 Deploy: get an alert when the site has an error
+
+**Wellbeing**
+- [ ] 🛠️ Develop: another clean-up pass on the code
+- [ ] 🚀 Deploy: prepare the app for the App Store and Google Play
+
+**Portfolio**
+- [ ] 🛠️ Develop: set a minimum for test coverage
+- [ ] 🚀 Deploy: run the tests on every push
+
+**Binko**
+- [ ] 🧭 Drive: write the changelog
+- [ ] 📚 Docs: add the guide for AI agents
+
+**Wordy**
+- [ ] 🛠️ Develop: write the first unit tests
+- [ ] 🚀 Deploy: run the checks on every push
+
+**All projects**
+- [ ] 🚀 Deploy: get the automatic checks running again on GitHub
+
+---
+
 ## Main projects
 
 Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarter** monorepo: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
@@ -56,10 +89,10 @@ Where each project stands across the six phases of its life: **Drive → Docs �
 
 | Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | 92% | 83% | 86% | 88% | 90% | 83% | **87%** |
-| [Singularity](https://singularity.blue) | 33% | 83% | 86% | 56% | 90% | 90% | **72%** |
-| [Wellbeing](https://www.wellbeing.pink) | 33% | 50% | 86% | 75% | 100% | 83% | **71%** |
-| [Portfolio](https://www.dicrescenzo.org) | 75% | 67% | 71% | 56% | 90% | 60% | **69%** |
+| [Recursive](https://recursive.gold) | 92% | 83% | 86% | 81% | 90% | 75% | **84%** |
+| [Singularity](https://singularity.blue) | 92% | 100% | 100% | 100% | 80% | 80% | **93%** |
+| [Wellbeing](https://www.wellbeing.pink) | 92% | 100% | 100% | 94% | 100% | 83% | **95%** |
+| [Portfolio](https://www.dicrescenzo.org) | 75% | 100% | 71% | 56% | 90% | 60% | **74%** |
 | Binko | 67% | 58% | 57% | 88% | 90% | 50% | **69%** |
 | [Taillé d'or](https://airbnb-php.vercel.app) | 33% | 50% | 29% | 56% | 70% | 60% | **49%** |
 | [Social View](https://facebook-php.vercel.app) | 33% | 50% | 14% | 44% | 60% | 60% | **42%** |
@@ -77,8 +110,8 @@ Steps, in order: **1. Vision** (pitch and goal) → **2. Specs** (written requir
 | Project | 1. Vision | 2. Specs | 3. Backlog | 4. Roadmap | 5. PR flow | 6. Changelog |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Singularity | ✅ | ⬜ | ⬜ | ⬜ | ✅ | ⬜ |
-| Wellbeing | 🟡 | 🟡 | ⬜ | ⬜ | ✅ | ⬜ |
+| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
 | Portfolio | ✅ | 🟡 | ✅ | ⬜ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | ⬜ | ✅ | 🟡 |
 | Taillé d'or | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
@@ -99,9 +132,9 @@ Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it loca
 | Project | 1. README | 2. Setup | 3. Architecture | 4. Data / API | 5. AI guide | 6. License |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| Wellbeing | 🟡 | 🟡 | ⬜ | ⬜ | ✅ | ✅ |
-| Portfolio | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
 | Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
 | Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
@@ -121,8 +154,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Project | 1. Mockups | 2. Tokens | 3. UI kit | 4. Responsive | 5. Theming | 6. A11y | 7. i18n |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Singularity | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ⬜ | 🟡 | ✅ | ✅ | ✅ | 🟡 | ✅ |
 | Binko | ⬜ | ✅ | 🟡 | ✅ | 🟡 | ⬜ | ✅ |
 | Taillé d'or | ⬜ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
@@ -142,9 +175,9 @@ Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, f
 
 | Project | 1. Code | 2. Lint & types | 3. Debug | 4. Refactor | 5. Unit | 6. Integration | 7. E2E | 8. Coverage |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| Singularity | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ⬜ | ✅ | ⬜ |
-| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | ⬜ |
+| Recursive | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | 🟡 | ⬜ | 🟡 | ✅ | ✅ | ⬜ | 🟡 |
 | Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
 | Taillé d'or | ✅ | ✅ | ⬜ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
@@ -165,7 +198,7 @@ Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned cha
 | Project | 1. Schema | 2. Migrations | 3. Seeds | 4. Access rules | 5. Hosted |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ |
-| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ⬜ |
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | 🟡 | ✅ | ✅ |
@@ -186,8 +219,8 @@ Steps, in order: **1. Build** (production build) → **2. CI** (tests run on eve
 
 | Project | 1. Build | 2. CI | 3. Hosting | 4. Domain | 5. Monitoring | 6. Stores |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 |
-| Singularity | ✅ | ✅ | ✅ | ✅ | 🟡 | ➖ |
+| Recursive | ✅ | ❌ | ✅ | ✅ | 🟡 | 🟡 |
+| Singularity | ✅ | ❌ | ✅ | ✅ | 🟡 | ➖ |
 | Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
 | Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
 | Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
