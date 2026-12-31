@@ -106,14 +106,14 @@ Where each project stands across the six phases of its life: **Drive → Docs �
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
 
-Steps, in order: **1. Plans** (business plan and launch plan) → **2. Market analysis** (customers and competitors) → **3. Product review** (users, gaps, priorities) → **4. Technical review** (code and architecture, with UML diagrams) → **5. Financial forecast** (sales, costs, cash) → **6. Pitch deck** (slides for partners and investors)
+Steps, in order: **1. Market analysis** (customers and competitors) → **2. Product review** (users, gaps, priorities) → **3. Technical review** (code and architecture, with UML diagrams) → **4. Plans** (business plan and launch plan) → **5. Financial forecast** (sales, costs, cash) → **6. Pitch deck** (slides for partners and investors)
 
-| Project | 1. Plans | 2. Market analysis | 3. Product review | 4. Technical review | 5. Financial forecast | 6. Pitch deck |
+| Project | 1. Market analysis | 2. Product review | 3. Technical review | 4. Plans | 5. Financial forecast | 6. Pitch deck |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Singularity | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ✅ |
-| Wellbeing | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| Binko | ⬜ | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Lifestyle (coming) | ⬜ | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ |
+| Singularity | ⬜ | 🟡 | 🟡 | 🟡 | ⬜ | ✅ |
+| Wellbeing | ⬜ | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
+| Binko | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Lifestyle (coming) | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 
 These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
 
@@ -122,10 +122,10 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 
 | Document | Contents | Format |
 | --- | --- | --- |
-| Plans | **Business plan:** how the project earns money: problem, offer, prices, costs, team, funding, next steps<br>**Launch plan:** when it opens and where the first users come from: channels, messages, dates, budget | Notion, Word, PDF |
 | Market analysis | Who needs it and who else is there: market size, trends, customer groups, competitors, rules to follow | Notion, Word, PDF |
 | Product review | What to build first: users and their needs, what works, gaps, priorities, measures of success | Notion, Word, PDF |
 | Technical review | How it is built and what to fix: architecture, data, API, security, tests, speed. With its UML and other diagrams: use case, class, sequence, activity, state, component and deployment, plus the data model and the user journeys | Notion, Word, PDF |
+| Plans | **Business plan:** how the project earns money: problem, offer, prices, costs, team, funding, next steps<br>**Launch plan:** when it opens and where the first users come from: channels, messages, dates, budget | Notion, Word, PDF |
 | Financial forecast | The next three years: sales, costs, cash and break-even, in a careful and a hopeful case | Excel, PDF |
 | Pitch deck | The project in a few slides, for partners and investors | PowerPoint, PDF |
 
