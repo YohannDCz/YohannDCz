@@ -8,7 +8,7 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ## To do next
 
-_Updated on 31 December 2026. Each task starts with its phase: Drive, Docs, Design, Develop, Database or Deploy. The main projects move forward every week, the others every month._
+_Updated on 31 December 2026. Each task starts with its phase: Drive, Docs, Design, Diversity, Develop, Database or Deploy. The main projects move forward every week, the others every month._
 
 **Recursive**
 - [ ] 🛠️ Develop: make the browser tests of the experience menu pass again
@@ -84,24 +84,24 @@ Most of these were cleaned up, updated and given tests in December 2026.
 
 ## Project status
 
-Where each project stands across the six phases of its life: **Drive → Docs → Design → Develop → Database → Deploy**. Each phase is split into ordered steps, detailed in the tables below. Percentages count a done step as 1 and a partial step as ½, and leave out steps that don't apply.
+Where each project stands across the seven phases of its life: **Drive → Docs → Design → Diversity → Develop → Database → Deploy**. Each phase is split into ordered steps, detailed in the tables below. Percentages count a done step as 1 and a partial step as ½, and leave out steps that don't apply.
 
 ✅ done · 🟡 partly done · ❌ set up but failing · ⬜ not yet · ➖ doesn't apply
 
-| Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | ➖ | 90% | 86% | 81% | 90% | 75% | **84%** |
-| [Singularity](https://singularity.blue) | 43% | 100% | 100% | 100% | 80% | 80% | **84%** |
-| [Wellbeing](https://www.wellbeing.pink) | 21% | 100% | 100% | 94% | 100% | 83% | **82%** |
-| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 56% | 90% | 60% | **73%** |
-| Binko | 7% | 60% | 57% | 88% | 90% | 50% | **58%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 29% | 56% | 70% | 60% | **53%** |
-| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 14% | 44% | 60% | 60% | **45%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 57% | 25% | ➖ | 40% | **34%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 64% | 56% | ➖ | 50% | **60%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 20% | 50% | ➖ | 60% | **54%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 21% | 50% | ➖ | 60% | **48%** |
-| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 57% | 19% | 50% | 42% | **48%** |
+| Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Recursive](https://recursive.gold) | ➖ | 90% | 93% | 100% | 81% | 90% | 75% | **86%** |
+| [Singularity](https://singularity.blue) | 43% | 100% | 100% | 100% | 100% | 80% | 80% | **85%** |
+| [Wellbeing](https://www.wellbeing.pink) | 21% | 100% | 93% | 100% | 94% | 100% | 83% | **81%** |
+| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 75% | 56% | 90% | 60% | **73%** |
+| Binko | 7% | 60% | 64% | 50% | 88% | 90% | 50% | **59%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 36% | 0% | 56% | 70% | 60% | **52%** |
+| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 21% | 0% | 44% | 60% | 60% | **44%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 64% | 0% | 25% | ➖ | 40% | **33%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 71% | 25% | 56% | ➖ | 50% | **59%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 38% | 25% | 50% | ➖ | 60% | **56%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 29% | 25% | 50% | ➖ | 60% | **48%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 64% | 50% | 19% | 50% | 42% | **50%** |
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -161,24 +161,24 @@ The Linear marks count the backlog and changelog each project already has.
 <details>
 <summary><b>🎨 Design</b>: Decide how it looks and feels, before and while it is built.</summary>
 
-Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours, type, spacing) → **3. UI kit** (reusable components) → **4. Responsive** (phone to desktop) → **5. Theming** (light and dark modes) → **6. A11y** (accessibility) → **7. i18n** (several languages)
+Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours, type, spacing) → **3. UI kit** (reusable components) → **4. Design system** (tokens, components and rules in one documented place) → **5. Responsive** (phone to desktop) → **6. Theming** (light and dark modes) → **7. Animations** (motion and transitions)
 
-| Project | 1. Mockups | 2. Tokens | 3. UI kit | 4. Responsive | 5. Theming | 6. A11y | 7. i18n |
+| Project | 1. Mockups | 2. Tokens | 3. UI kit | 4. Design system | 5. Responsive | 6. Theming | 7. Animations |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Portfolio | ⬜ | 🟡 | ✅ | ✅ | ✅ | 🟡 | ✅ |
-| Binko | ⬜ | ✅ | 🟡 | ✅ | 🟡 | ⬜ | ✅ |
-| Taillé d'or | ⬜ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Social View | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| Kanban | ✅ | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
-| Cocktaylz | ⬜ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
-| Forest Run | ⬜ | ⬜ | ➖ | 🟡 | ➖ | 🟡 | ⬜ |
-| macOS Ventura | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
-| Wordy | ⬜ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
+| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
+| Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
+| Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
+| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
+| Social View | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | 🟡 |
+| Kanban | ✅ | 🟡 | 🟡 | ⬜ | ✅ | ✅ | 🟡 |
+| Cocktaylz | ⬜ | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
+| Forest Run | ⬜ | ⬜ | ➖ | ➖ | 🟡 | ➖ | ✅ |
+| macOS Ventura | ⬜ | ⬜ | 🟡 | ⬜ | 🟡 | ⬜ | ✅ |
+| Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
 
-**4. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
+**5. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
 
 | Project | 📱 Phone | 📲 Tablet | 🖥️ Desktop |
 | --- | :---: | :---: | :---: |
@@ -236,6 +236,28 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
     <td width="50%" align="center"><img src="screenshots/simple-todo.jpg" alt="Simple Todo on the screens it supports" width="100%"><br><b>Simple Todo</b></td>
   </tr>
 </table>
+
+</details>
+
+<details>
+<summary><b>🌍 Diversity</b>: Open the project to everyone, whatever their abilities or language.</summary>
+
+Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
+
+| Project | 1. A11y | 2. i18n |
+| --- | :---: | :---: |
+| Recursive | ✅ | ✅ |
+| Singularity | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ |
+| Portfolio | 🟡 | ✅ |
+| Binko | ⬜ | ✅ |
+| Taillé d'or | ⬜ | ⬜ |
+| Social View | ⬜ | ⬜ |
+| Kanban | ⬜ | ⬜ |
+| Cocktaylz | 🟡 | ⬜ |
+| Forest Run | 🟡 | ⬜ |
+| macOS Ventura | 🟡 | ⬜ |
+| Wordy | 🟡 | 🟡 |
 
 </details>
 
