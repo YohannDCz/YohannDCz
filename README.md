@@ -6,7 +6,9 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
-## Shared features
+## Projects
+
+### Shared features
 
 The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[electron-cli](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
 
@@ -36,9 +38,7 @@ The features I want to turn into packages: one package per feature, so every pro
 | **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
 
----
-
-## Projects
+### Project by project
 
 What each project is, with the features that belong only to it.
 
