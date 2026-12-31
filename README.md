@@ -203,6 +203,65 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | macOS Ventura | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
 | Wordy | ⬜ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
 
+**4. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
+
+| Project | 📱 Phone | 📲 Tablet | 🖥️ Desktop |
+| --- | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ |
+| Portfolio | ✅ | ✅ | ✅ |
+| Binko | ✅ | ➖ | ➖ |
+| Taillé d'or | ✅ | ✅ | ✅ |
+| Social View | ✅ | ✅ | ✅ |
+| Kanban | ✅ | ✅ | ✅ |
+| Cocktaylz | ✅ | ✅ | ✅ |
+| Forest Run | ⬜ | 🟡 | ✅ |
+| macOS Ventura | 🟡 | 🟡 | ✅ |
+| Wordy | ✅ | ✅ | ✅ |
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/recursive.jpg" alt="Recursive on the screens it supports" width="100%"><br><b>Recursive</b></td>
+    <td width="50%" align="center"><img src="screenshots/singularity.jpg" alt="Singularity on the screens it supports" width="100%"><br><b>Singularity</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/wellbeing.jpg" alt="Wellbeing on the screens it supports" width="100%"><br><b>Wellbeing</b></td>
+    <td width="50%" align="center"><img src="screenshots/portfolio.jpg" alt="Portfolio on the screens it supports" width="100%"><br><b>Portfolio</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/wordy.jpg" alt="Wordy on the screens it supports" width="100%"><br><b>Wordy</b></td>
+    <td width="50%" align="center"><img src="screenshots/binko.jpg" alt="Binko on the screens it supports" width="100%"><br><b>Binko</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/airbnb.jpg" alt="Taillé d'or on the screens it supports" width="100%"><br><b>Taillé d'or</b></td>
+    <td width="50%" align="center"><img src="screenshots/facebook.jpg" alt="Social View on the screens it supports" width="100%"><br><b>Social View</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/kanban.jpg" alt="Kanban on the screens it supports" width="100%"><br><b>Kanban</b></td>
+    <td width="50%" align="center"><img src="screenshots/cocktaylz.jpg" alt="Cocktaylz on the screens it supports" width="100%"><br><b>Cocktaylz</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/webrunner.jpg" alt="Forest Run on the screens it supports" width="100%"><br><b>Forest Run</b></td>
+    <td width="50%" align="center"><img src="screenshots/ventura.jpg" alt="macOS Ventura on the screens it supports" width="100%"><br><b>macOS Ventura</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/stickersmash.jpg" alt="StickerSmash on the screens it supports" width="100%"><br><b>StickerSmash</b></td>
+    <td width="50%" align="center"><img src="screenshots/portfolio-1-0.jpg" alt="Portfolio 1.0 on the screens it supports" width="100%"><br><b>Portfolio 1.0</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/devjobs.jpg" alt="Devjobs on the screens it supports" width="100%"><br><b>Devjobs</b></td>
+    <td width="50%" align="center"><img src="screenshots/linksharing.jpg" alt="Link sharing on the screens it supports" width="100%"><br><b>Link sharing</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/my-team.jpg" alt="myteam on the screens it supports" width="100%"><br><b>myteam</b></td>
+    <td width="50%" align="center"><img src="screenshots/quiz-app.jpg" alt="Pompeii quiz on the screens it supports" width="100%"><br><b>Pompeii quiz</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/simple-todo.jpg" alt="Simple Todo on the screens it supports" width="100%"><br><b>Simple Todo</b></td>
+  </tr>
+</table>
+
 </details>
 
 <details>
