@@ -6,63 +6,22 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
-## Features to turn into packages
-
-One package per feature, so every project shares the same code. Most of them start from the **TurboStarter** base of Recursive, Singularity and Wellbeing.
-
-✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
-
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
-| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
-| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
-| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
-| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
-| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
-
-**Features that belong to one project**
-
-| Project | Features |
-| --- | --- |
-| Recursive | Already in one package: 3D tetrahedron scene, word campaign with its countdown, experience menu, visitor tracks, tips. To extract: wallet ticket |
-| Singularity | 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check |
-| Wellbeing | Articles and categories, article editor, expert directory, guided sessions with their player, calls with experts, AI coach and guided chat, planner, tracker, favourites, family accounts, search |
-| Binko | Product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges |
-| Wordy | Offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites |
-| Portfolio | Project pages with device frames, app preview in an iPhone frame, web terminal, multilingual fields, drag-and-drop ordering, CV page, image uploads, guest mode for the admin panel |
-
----
-
 ## Projects
+
+What each project is, and the features I want to turn into packages: the ones that belong to one project are in its row, and the ones that several projects share are in the last list.
 
 <details open>
 <summary><b>Main projects</b> (5)</summary>
 
-Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarter** monorepo: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
+Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
 
-| Project | What it is | Framework and main packages |
+| Project | What it is | Stack |
 | --- | --- | --- |
-| [Wellbeing](https://wellbeing-inky.vercel.app) | Wellbeing platform: articles, experts, member accounts, paid plans and an AI assistant | Next.js 16, Hono, Drizzle, Better Auth, Supabase (storage), Stripe, AI SDK + xAI Grok, PostHog, Three.js |
-| [Recursive](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase | Next.js 16 + Expo (React Native), Hono, Drizzle, Better Auth, Supabase, Stripe, AI SDK + OpenAI, Three.js |
-| [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective | Next.js 16, Hono, Drizzle, Better Auth, AI SDK + OpenAI, Three.js |
-| Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days | Flutter, Supabase, RevenueCat, Google Maps |
-| [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries | React Native (Expo), SQLite |
+| [Wellbeing](https://wellbeing-inky.vercel.app) | Wellbeing platform: articles, experts, member accounts, paid plans and an AI assistant<br>**Own features:** articles and categories, article editor, expert directory, guided sessions with their player, calls with experts, AI coach and guided chat, planner, tracker, favourites, family accounts, search | TurboStarter, Supabase (storage), Stripe, xAI Grok, PostHog, Three.js |
+| [Recursive](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase<br>**Own features:** 3D tetrahedron scene, word campaign with its countdown, experience menu, visitor tracks, tips (all in one package already), wallet ticket | TurboStarter + Expo (React Native), Supabase, Stripe, OpenAI, Three.js |
+| [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective<br>**Own features:** 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check | TurboStarter, OpenAI, Three.js |
+| Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days<br>**Own features:** product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges | Flutter, Supabase, RevenueCat, Google Maps |
+| [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries<br>**Own features:** offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites | React Native (Expo), SQLite |
 
 </details>
 
@@ -71,7 +30,7 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Portfolio](https://dicrescenzo.dev) | My portfolio in four languages (FR, EN, HI, AR), with its own admin panel | Next.js 16, React 19, Tailwind CSS 4, shadcn/ui, Supabase, Resend |
+| [Portfolio](https://dicrescenzo.dev) | My portfolio in four languages (FR, EN, HI, AR), with its own admin panel<br>**Own features:** project pages with device frames, app preview in an iPhone frame, web terminal, multilingual fields, drag-and-drop ordering, CV page, image uploads, guest mode for the admin panel | Next.js 16, React 19, Tailwind CSS 4, shadcn/ui, Supabase, Resend |
 | [Taillé d'or](https://airbnb-php.vercel.app) | Airbnb-style booking site (school project) | PHP, MariaDB |
 | [Social View](https://facebook-php.vercel.app) | A mini social network built at HETIC | PHP, PostgreSQL |
 | [Garage V. Parrot](https://garage-flutter.vercel.app) | Garage app: cars for sale, services, reviews, admin | Flutter, Supabase |
@@ -100,7 +59,40 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 
 </details>
 
-Most of these were cleaned up, updated and given tests in December 2026.
+<details>
+<summary><b>Shared features to turn into packages</b> (21, with 14 already a package in at least one project)</summary>
+
+One package per feature, so every project shares the same code. Most of them start from the TurboStarter base.
+
+✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
+| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
+| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
+| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
+| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+
+</details>
+
+_Most of the medium and small projects were cleaned up, updated and given tests in December 2026._
 
 ---
 
