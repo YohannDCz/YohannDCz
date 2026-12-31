@@ -90,18 +90,18 @@ Where each project stands across the six phases of its life: **Drive → Docs �
 
 | Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | ➖ | 92% | 86% | 81% | 90% | 75% | **84%** |
+| [Recursive](https://recursive.gold) | ➖ | 90% | 86% | 81% | 90% | 75% | **84%** |
 | [Singularity](https://singularity.blue) | 42% | 100% | 100% | 100% | 80% | 80% | **85%** |
 | [Wellbeing](https://www.wellbeing.pink) | 25% | 100% | 100% | 94% | 100% | 83% | **84%** |
-| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 56% | 90% | 60% | **74%** |
-| Binko | 8% | 67% | 57% | 88% | 90% | 50% | **61%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 50% | 29% | 56% | 70% | 60% | **52%** |
-| [Social View](https://facebook-php.vercel.app) | ➖ | 50% | 14% | 44% | 60% | 60% | **44%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 17% | 57% | 25% | ➖ | 40% | **35%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 67% | 64% | 56% | ➖ | 50% | **59%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 83% | 20% | 50% | ➖ | 60% | **54%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 67% | 21% | 50% | ➖ | 60% | **48%** |
-| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 92% | 57% | 19% | 50% | 42% | **50%** |
+| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 56% | 90% | 60% | **73%** |
+| Binko | 8% | 60% | 57% | 88% | 90% | 50% | **60%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 29% | 56% | 70% | 60% | **53%** |
+| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 14% | 44% | 60% | 60% | **45%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 57% | 25% | ➖ | 40% | **34%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 64% | 56% | ➖ | 50% | **60%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 20% | 50% | ➖ | 60% | **54%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 21% | 50% | ➖ | 60% | **48%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 57% | 19% | 50% | 42% | **48%** |
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -136,22 +136,24 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 <details>
 <summary><b>📚 Docs</b>: Explain the project, what is planned and what has changed.</summary>
 
-Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Backlog** (list of tasks) → **5. Changelog** (history of versions) → **6. License** (terms of use)
+Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Linear** (backlog and changelog together) → **5. License** (terms of use)
 
-| Project | 1. README | 2. Setup | 3. Architecture | 4. Backlog | 5. Changelog | 6. License |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | 🟡 | ✅ | ✅ | 🟡 | ⬜ |
-| Taillé d'or | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ⬜ |
-| Social View | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ⬜ |
-| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ⬜ |
-| Cocktaylz | ✅ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
-| Forest Run | ✅ | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| macOS Ventura | ✅ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
-| Wordy | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
+| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| Kanban | ⬜ | ⬜ | ⬜ | 🟡 | ⬜ |
+| Cocktaylz | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Forest Run | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| macOS Ventura | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
+
+The Linear marks count the backlog and changelog each project already has.
 
 </details>
 
