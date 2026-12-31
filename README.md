@@ -6,9 +6,41 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
+## Shared features
+
+The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **electron-cli** will hold their native version for each platform.
+
+✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
+| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
+| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
+| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
+| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+
+---
+
 ## Projects
 
-What each project is, and the features I want to turn into packages: the ones that belong to one project are in its row, and the ones that several projects share are in the last list.
+What each project is, with the features that belong only to it.
 
 <details open>
 <summary><b>Main projects</b> (6)</summary>
@@ -22,7 +54,7 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 | [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective<br>**Own features:** 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check | TurboStarter, OpenAI, Three.js |
 | Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days<br>**Own features:** product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges | Flutter, Supabase, RevenueCat, Google Maps |
 | [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries<br>**Own features:** offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites | React Native (Expo), SQLite |
-| electron-cli | The shared features below as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, Expo, Swift, Kotlin, Kotlin Multiplatform and Flutter, shared tokens and translations, command to add a feature to a project | TypeScript, Expo, Swift, Kotlin, Kotlin Multiplatform, Flutter |
+| electron-cli | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, Expo, Swift, Kotlin, Kotlin Multiplatform and Flutter, shared tokens and translations, command to add a feature to a project | TypeScript, Expo, Swift, Kotlin, Kotlin Multiplatform, Flutter |
 
 </details>
 
@@ -57,39 +89,6 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 | [Simple Todo](https://github.com/YohannDCz/simpletodo-reactnative) | A simple todo list | React Native (Expo) |
 | [Portfolio 1.0](https://portfolio-ashen-five-41.vercel.app/) | My first portfolio site | React, Vite |
 | [Code archive](https://code-clones.vercel.app/) | My first websites, summer 2022, browsable from one page | HTML, CSS, ES5 |
-
-</details>
-
-<details>
-<summary><b>Shared features</b> (21)</summary>
-
-One package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **electron-cli** will hold their native version for each platform.
-
-✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
-
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
-| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
-| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
-| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
-| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
-| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
 
 </details>
 
