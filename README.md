@@ -27,7 +27,7 @@ _Updated on 31 December 2026. Each task starts with its phase: Drive, Docs, Desi
 - [ ] 🚀 Deploy: run the tests on every push
 
 **Binko**
-- [ ] 🧭 Drive: write the changelog
+- [ ] 📚 Docs: write the changelog
 - [ ] 📚 Docs: add the guide for AI agents
 - [ ] 🚀 Deploy: add a Google Maps key so the map works in the web version
 
@@ -90,38 +90,38 @@ Where each project stands across the six phases of its life: **Drive → Docs �
 
 | Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | 92% | 83% | 86% | 81% | 90% | 75% | **84%** |
-| [Singularity](https://singularity.blue) | 92% | 100% | 100% | 100% | 80% | 80% | **93%** |
-| [Wellbeing](https://www.wellbeing.pink) | 92% | 100% | 100% | 94% | 100% | 83% | **95%** |
-| [Portfolio](https://www.dicrescenzo.org) | 75% | 100% | 71% | 56% | 90% | 60% | **74%** |
-| Binko | 67% | 58% | 57% | 88% | 90% | 50% | **69%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | 33% | 50% | 29% | 56% | 70% | 60% | **49%** |
-| [Social View](https://facebook-php.vercel.app) | 33% | 50% | 14% | 44% | 60% | 60% | **42%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | 17% | 0% | 57% | 25% | ➖ | 40% | **28%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | 42% | 60% | 64% | 56% | ➖ | 50% | **55%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | 42% | 80% | 20% | 50% | ➖ | 60% | **50%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | 42% | 60% | 21% | 50% | ➖ | 60% | **45%** |
-| [Wordy](https://wordy-mu-ten.vercel.app) | 75% | 92% | 57% | 19% | 50% | 42% | **54%** |
+| [Recursive](https://recursive.gold) | 83% | 92% | 86% | 81% | 90% | 75% | **84%** |
+| [Singularity](https://singularity.blue) | 83% | 100% | 100% | 100% | 80% | 80% | **93%** |
+| [Wellbeing](https://www.wellbeing.pink) | 83% | 100% | 100% | 94% | 100% | 83% | **94%** |
+| [Portfolio](https://www.dicrescenzo.org) | 50% | 100% | 71% | 56% | 90% | 60% | **72%** |
+| Binko | 50% | 67% | 57% | 88% | 90% | 50% | **70%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | 17% | 50% | 29% | 56% | 70% | 60% | **49%** |
+| [Social View](https://facebook-php.vercel.app) | 17% | 50% | 14% | 44% | 60% | 60% | **41%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | 0% | 17% | 57% | 25% | ➖ | 40% | **31%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | 17% | 67% | 64% | 56% | ➖ | 50% | **55%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | 17% | 83% | 20% | 50% | ➖ | 60% | **50%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | 17% | 67% | 21% | 50% | ➖ | 60% | **45%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | 50% | 92% | 57% | 19% | 50% | 42% | **50%** |
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project, from the idea to shipped versions.</summary>
 
-Steps, in order: **1. Vision** (pitch and goal) → **2. Specs** (written requirements) → **3. Backlog** (list of tasks) → **4. Roadmap** (milestones and dates) → **5. PR flow** (work lands through pull requests) → **6. Changelog** (history of versions)
+Steps, in order: **1. Specs** (written requirements) → **2. Roadmap** (milestones and dates) → **3. PR flow** (work lands through pull requests)
 
-| Project | 1. Vision | 2. Specs | 3. Backlog | 4. Roadmap | 5. PR flow | 6. Changelog |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Portfolio | ✅ | 🟡 | ✅ | ⬜ | ✅ | ✅ |
-| Binko | ✅ | 🟡 | ✅ | ⬜ | ✅ | 🟡 |
-| Taillé d'or | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
-| Social View | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
-| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ✅ |
-| Cocktaylz | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
-| Forest Run | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
-| macOS Ventura | ✅ | ⬜ | ⬜ | ⬜ | 🟡 | ✅ |
-| Wordy | ✅ | ✅ | ✅ | ⬜ | 🟡 | ✅ |
+| Project | 1. Specs | 2. Roadmap | 3. PR flow |
+| --- | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | ✅ |
+| Singularity | ✅ | 🟡 | ✅ |
+| Wellbeing | ✅ | 🟡 | ✅ |
+| Portfolio | 🟡 | ⬜ | ✅ |
+| Binko | 🟡 | ⬜ | ✅ |
+| Taillé d'or | ⬜ | ⬜ | 🟡 |
+| Social View | ⬜ | ⬜ | 🟡 |
+| Kanban | ⬜ | ⬜ | ⬜ |
+| Cocktaylz | ⬜ | ⬜ | 🟡 |
+| Forest Run | ⬜ | ⬜ | 🟡 |
+| macOS Ventura | ⬜ | ⬜ | 🟡 |
+| Wordy | ✅ | ⬜ | 🟡 |
 
 **Project documents.** The documents behind my big projects, from the business to the code. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
 
@@ -157,23 +157,23 @@ Steps, in order: **1. Vision** (pitch and goal) → **2. Specs** (written requir
 </details>
 
 <details>
-<summary><b>📚 Docs</b>: Explain the project to users, contributors and AI agents.</summary>
+<summary><b>📚 Docs</b>: Explain the project, what is planned and what has changed.</summary>
 
-Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Data / API** (schema, endpoints, data sources) → **5. AI guide** (CLAUDE.md / AGENTS.md) → **6. License** (terms of use)
+Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Backlog** (list of tasks) → **5. Changelog** (history of versions) → **6. License** (terms of use)
 
-| Project | 1. README | 2. Setup | 3. Architecture | 4. Data / API | 5. AI guide | 6. License |
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Backlog | 5. Changelog | 6. License |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ |
+| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
-| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
-| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ⬜ |
-| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Cocktaylz | ✅ | ✅ | ✅ | ➖ | ⬜ | ⬜ |
-| Forest Run | ✅ | ✅ | ✅ | ➖ | ⬜ | ✅ |
-| macOS Ventura | ✅ | ✅ | ✅ | ➖ | ⬜ | ⬜ |
+| Binko | ✅ | 🟡 | ✅ | ✅ | 🟡 | ⬜ |
+| Taillé d'or | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ⬜ |
+| Social View | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ⬜ |
+| Kanban | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ⬜ |
+| Cocktaylz | ✅ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
+| Forest Run | ✅ | ✅ | ✅ | ⬜ | ✅ | ✅ |
+| macOS Ventura | ✅ | ✅ | ✅ | ⬜ | ✅ | ⬜ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 |
 
 </details>
