@@ -109,9 +109,11 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 | **Medium** |  |  |  |  |  |  |  |  |  |
 | [Portfolio](https://dicrescenzo.dev) | **69%** | ➖ | 100% | 71% | 75% | 57% | 33% | 92% | 60% |
 | [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
-| **Archives** | **43%** | ➖ | 60% | 44% | 20% | 44% | 31% | 63% | 55% |
+| [Taillé d'or](https://airbnb-php.vercel.app) | **44%** | ➖ | 60% | 36% | 8% | 57% | 25% | 67% | 60% |
+| [Social View](https://facebook-php.vercel.app) | **38%** | ➖ | 60% | 21% | 8% | 43% | 25% | 58% | 60% |
+| **Archives** | **44%** | ➖ | 60% | 52% | 26% | 41% | 33% | ➖ | 52% |
 
-**Archives** groups six older projects, two medium and four small: [Taillé d'or](https://airbnb-php.vercel.app), [Social View](https://facebook-php.vercel.app), [Kanban](https://kanban-react-sepia.vercel.app/), [Cocktaylz](https://cocktaylz-reactnative.vercel.app), [Forest Run](https://webrunner-w3c.vercel.app) and [macOS Ventura](https://ventura-w3c.vercel.app). In every table, its percentages are the average of the six.
+**Archives** groups four small projects: [Kanban](https://kanban-react-sepia.vercel.app/), [Cocktaylz](https://cocktaylz-reactnative.vercel.app), [Forest Run](https://webrunner-w3c.vercel.app) and [macOS Ventura](https://ventura-w3c.vercel.app). In every table, its percentages are the average of the four.
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -157,7 +159,9 @@ Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it loca
 | Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
 | Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
-| Archives | 83% | 83% | 67% | 50% | 17% |
+| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| Archives | 75% | 75% | 75% | 50% | 25% |
 
 The Linear marks count the backlog and changelog each project already has.
 
@@ -176,7 +180,9 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
 | Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
-| Archives | 17% | 25% | 40% | 10% | 75% | 70% | 67% |
+| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
+| Social View | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | 🟡 |
+| Archives | 25% | 38% | 67% | 17% | 75% | 67% | 75% |
 
 **5. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
 
@@ -188,7 +194,9 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Binko | ✅ | ➖ | ➖ |
 | Portfolio | ✅ | ✅ | ✅ |
 | Wordy | ✅ | ✅ | ✅ |
-| Archives | 75% | 83% | 100% |
+| Taillé d'or | ✅ | ✅ | ✅ |
+| Social View | ✅ | ✅ | ✅ |
+| Archives | 63% | 75% | 100% |
 
 <table>
   <tr>
@@ -247,7 +255,9 @@ Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
 | Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
 | Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 | 🟡 |
 | Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ | ✅ |
-| Archives | 25% | 0% | 0% | 0% | 17% | 67% |
+| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
+| Social View | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
+| Archives | 38% | 0% | 0% | 0% | 25% | 75% |
 
 </details>
 
@@ -264,7 +274,9 @@ Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, f
 | Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
 | Portfolio | ✅ | 🟡 | ⬜ | ✅ | ✅ | ⬜ | 🟡 |
 | Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Archives | 100% | 42% | 0% | 83% | 50% | 33% | 0% |
+| Taillé d'or | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
+| Social View | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
+| Archives | 100% | 38% | 0% | 75% | 25% | 50% | 0% |
 
 </details>
 
@@ -281,7 +293,9 @@ Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refac
 | Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ |
 | Portfolio | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 | Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
-| Archives | 67% | 67% | 50% | 0% | 0% | 0% |
+| Taillé d'or | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Social View | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Archives | 75% | 75% | 50% | 0% | 0% | 0% |
 
 </details>
 
@@ -298,7 +312,9 @@ Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned cha
 | Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
 | Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
 | Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ |
-| Archives | 100% | 25% | 100% | 50% | 50% | 50% |
+| Taillé d'or | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
+| Social View | ✅ | ⬜ | ✅ | 🟡 | 🟡 | 🟡 |
+| Archives | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 </details>
 
@@ -315,7 +331,9 @@ Steps, in order: **1. Build** (production build) → **2. CI** (tests run on eve
 | Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
 | Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
 | Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
-| Archives | 100% | 83% | 100% | 0% | 0% | 0% |
+| Taillé d'or | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Social View | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Archives | 100% | 75% | 100% | 0% | 0% | 0% |
 
 </details>
 
