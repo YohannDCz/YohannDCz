@@ -6,6 +6,49 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
+## Features to turn into packages
+
+One package per feature, so every project shares the same code. Most of them start from the **TurboStarter** base of Recursive, Singularity and Wellbeing.
+
+✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
+
+| Feature | Recursive | Singularity | Wellbeing | Portfolio | Binko | Wordy |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | ⬜ | 🟡 | ⬜ |
+| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
+| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
+| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Email**: templates and sending | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
+| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
+| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
+| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
+
+**Features that belong to one project**
+
+| Project | Features |
+| --- | --- |
+| Recursive | Already in one package: 3D tetrahedron scene, word campaign with its countdown, experience menu, visitor tracks, tips. To extract: wallet ticket |
+| Singularity | 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check |
+| Wellbeing | Articles and categories, article editor, expert directory, guided sessions with their player, calls with experts, AI coach and guided chat, planner, tracker, favourites, family accounts, search |
+| Portfolio | Project pages with device frames, app preview in an iPhone frame, web terminal, multilingual fields, drag-and-drop ordering, CV page, image uploads, guest mode for the admin panel |
+| Binko | Product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges |
+| Wordy | Offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites |
+
+---
+
 ## Main projects
 
 Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarter** monorepo: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
@@ -61,13 +104,10 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 | [Wellbeing](https://www.wellbeing.pink) | 21% | 100% | 93% | 83% | 100% | 50% | 100% | 83% | **78%** |
 | [Portfolio](https://dicrescenzo.dev) | ➖ | 100% | 71% | 75% | 57% | 33% | 92% | 60% | **69%** |
 | Binko | 7% | 60% | 64% | 42% | 86% | 50% | 83% | 50% | **55%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 36% | 8% | 57% | 25% | 67% | 60% | **44%** |
-| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 21% | 8% | 43% | 25% | 58% | 60% | **38%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 64% | 40% | 21% | 33% | ➖ | 40% | **36%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 71% | 10% | 57% | 17% | ➖ | 50% | **47%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 38% | 30% | 43% | 42% | ➖ | 60% | **50%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 29% | 25% | 43% | 42% | ➖ | 60% | **43%** |
 | [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% | **49%** |
+| Archives | ➖ | 60% | 44% | 20% | 44% | 31% | 63% | 55% | **43%** |
+
+**Archives** groups six older projects: [Taillé d'or](https://airbnb-php.vercel.app), [Social View](https://facebook-php.vercel.app), [Kanban](https://kanban-react-sepia.vercel.app/), [Cocktaylz](https://cocktaylz-reactnative.vercel.app), [Forest Run](https://webrunner-w3c.vercel.app) and [macOS Ventura](https://ventura-w3c.vercel.app). In every table, its percentages are the average of the six.
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -112,13 +152,8 @@ Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it loca
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
-| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
-| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
-| Kanban | ⬜ | ⬜ | ⬜ | 🟡 | ⬜ |
-| Cocktaylz | ✅ | ✅ | ✅ | 🟡 | ⬜ |
-| Forest Run | ✅ | ✅ | ✅ | 🟡 | ✅ |
-| macOS Ventura | ✅ | ✅ | ✅ | 🟡 | ⬜ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Archives | 83% | 83% | 67% | 50% | 17% |
 
 The Linear marks count the backlog and changelog each project already has.
 
@@ -136,13 +171,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
-| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
-| Social View | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | 🟡 |
-| Kanban | ✅ | 🟡 | 🟡 | ⬜ | ✅ | ✅ | 🟡 |
-| Cocktaylz | ⬜ | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
-| Forest Run | ⬜ | ⬜ | ➖ | ➖ | 🟡 | ➖ | ✅ |
-| macOS Ventura | ⬜ | ⬜ | 🟡 | ⬜ | 🟡 | ⬜ | ✅ |
 | Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
+| Archives | 17% | 25% | 40% | 10% | 75% | 70% | 67% |
 
 **5. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
 
@@ -153,13 +183,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Wellbeing | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | ✅ | ✅ |
 | Binko | ✅ | ➖ | ➖ |
-| Taillé d'or | ✅ | ✅ | ✅ |
-| Social View | ✅ | ✅ | ✅ |
-| Kanban | ✅ | ✅ | ✅ |
-| Cocktaylz | ✅ | ✅ | ✅ |
-| Forest Run | ⬜ | 🟡 | ✅ |
-| macOS Ventura | 🟡 | 🟡 | ✅ |
 | Wordy | ✅ | ✅ | ✅ |
+| Archives | 75% | 83% | 100% |
 
 <table>
   <tr>
@@ -217,13 +242,8 @@ Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
 | Wellbeing | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
 | Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 | 🟡 |
 | Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
-| Social View | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
-| Kanban | ⬜ | ⬜ | ⬜ | ➖ | ✅ | ✅ |
-| Cocktaylz | 🟡 | ⬜ | ⬜ | ➖ | ⬜ | ⬜ |
-| Forest Run | 🟡 | ⬜ | ⬜ | ➖ | ⬜ | ✅ |
-| macOS Ventura | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ✅ |
 | Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ | ✅ |
+| Archives | 25% | 0% | 0% | 0% | 17% | 67% |
 
 </details>
 
@@ -239,13 +259,8 @@ Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, f
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | 🟡 | ⬜ | ✅ | ✅ | ⬜ | 🟡 |
 | Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Taillé d'or | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Social View | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Kanban | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Cocktaylz | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Forest Run | ✅ | ⬜ | ⬜ | ✅ | ⬜ | ✅ | ⬜ |
-| macOS Ventura | ✅ | ⬜ | ⬜ | ✅ | ⬜ | ✅ | ⬜ |
 | Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Archives | 100% | 42% | 0% | 83% | 50% | 33% | 0% |
 
 </details>
 
@@ -261,13 +276,8 @@ Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refac
 | Wellbeing | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
 | Portfolio | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 | Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ |
-| Taillé d'or | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Social View | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Kanban | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Cocktaylz | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Forest Run | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
-| macOS Ventura | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
 | Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
+| Archives | 67% | 67% | 50% | 0% | 0% | 0% |
 
 </details>
 
@@ -283,13 +293,8 @@ Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned cha
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
-| Taillé d'or | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
-| Social View | ✅ | ⬜ | ✅ | 🟡 | 🟡 | 🟡 |
-| Kanban | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Cocktaylz | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Forest Run | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| macOS Ventura | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 | Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ |
+| Archives | 100% | 25% | 100% | 50% | 50% | 50% |
 
 </details>
 
@@ -305,13 +310,8 @@ Steps, in order: **1. Build** (production build) → **2. CI** (tests run on eve
 | Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
 | Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
 | Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
-| Taillé d'or | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
-| Social View | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
-| Kanban | ✅ | ⬜ | ✅ | ⬜ | ⬜ | ➖ |
-| Cocktaylz | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| Forest Run | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
-| macOS Ventura | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
 | Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
+| Archives | 100% | 83% | 100% | 0% | 0% | 0% |
 
 </details>
 
