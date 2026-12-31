@@ -8,7 +8,7 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ## Shared features
 
-The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **electron-cli** will hold their native version for each platform.
+The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[electron-cli](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
 
 ✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
 
@@ -54,7 +54,7 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 | [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective<br>**Own features:** 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check | TurboStarter, OpenAI, Three.js |
 | Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days<br>**Own features:** product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges | Flutter, Supabase, RevenueCat, Google Maps |
 | [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries<br>**Own features:** offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites | React Native (Expo), SQLite |
-| electron-cli | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, Expo, Swift, Kotlin, Kotlin Multiplatform and Flutter, shared tokens and translations, command to add a feature to a project | TypeScript, Expo, Swift, Kotlin, Kotlin Multiplatform, Flutter |
+| [electron-cli](https://github.com/YohannDCz/electron-cli) | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, Expo, Swift, Kotlin, Kotlin Multiplatform and Flutter, shared tokens and translations, command to add a feature to a project | TypeScript, Expo, Swift, Kotlin, Kotlin Multiplatform, Flutter |
 
 </details>
 
@@ -110,7 +110,7 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 | [Wellbeing](https://www.wellbeing.pink) | **78%** | 21% | 100% | 93% | 83% | 100% | 50% | 100% | 83% |
 | Binko | **55%** | 7% | 60% | 64% | 42% | 86% | 50% | 83% | 50% |
 | [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
-| electron-cli | **5%** | ➖ | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
+| [electron-cli](https://github.com/YohannDCz/electron-cli) | **5%** | ➖ | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
 | **Medium** |  |  |  |  |  |  |  |  |  |
 | [Portfolio](https://dicrescenzo.dev) | **69%** | ➖ | 100% | 71% | 75% | 57% | 33% | 92% | 60% |
 | [Taillé d'or](https://airbnb-php.vercel.app) | **44%** | ➖ | 60% | 36% | 8% | 57% | 25% | 67% | 60% |
