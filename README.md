@@ -90,66 +90,43 @@ Where each project stands across the six phases of its life: **Drive → Docs �
 
 | Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | 83% | 92% | 86% | 81% | 90% | 75% | **84%** |
-| [Singularity](https://singularity.blue) | 83% | 100% | 100% | 100% | 80% | 80% | **93%** |
-| [Wellbeing](https://www.wellbeing.pink) | 83% | 100% | 100% | 94% | 100% | 83% | **94%** |
-| [Portfolio](https://www.dicrescenzo.org) | 50% | 100% | 71% | 56% | 90% | 60% | **72%** |
-| Binko | 50% | 67% | 57% | 88% | 90% | 50% | **70%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | 17% | 50% | 29% | 56% | 70% | 60% | **49%** |
-| [Social View](https://facebook-php.vercel.app) | 17% | 50% | 14% | 44% | 60% | 60% | **41%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | 0% | 17% | 57% | 25% | ➖ | 40% | **31%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | 17% | 67% | 64% | 56% | ➖ | 50% | **55%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | 17% | 83% | 20% | 50% | ➖ | 60% | **50%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | 17% | 67% | 21% | 50% | ➖ | 60% | **45%** |
-| [Wordy](https://wordy-mu-ten.vercel.app) | 50% | 92% | 57% | 19% | 50% | 42% | **50%** |
+| [Recursive](https://recursive.gold) | ➖ | 92% | 86% | 81% | 90% | 75% | **84%** |
+| [Singularity](https://singularity.blue) | 50% | 100% | 100% | 100% | 80% | 80% | **86%** |
+| [Wellbeing](https://www.wellbeing.pink) | 33% | 100% | 100% | 94% | 100% | 83% | **86%** |
+| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 56% | 90% | 60% | **74%** |
+| Binko | 17% | 67% | 57% | 88% | 90% | 50% | **63%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 50% | 29% | 56% | 70% | 60% | **52%** |
+| [Social View](https://facebook-php.vercel.app) | ➖ | 50% | 14% | 44% | 60% | 60% | **44%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 17% | 57% | 25% | ➖ | 40% | **35%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 67% | 64% | 56% | ➖ | 50% | **59%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 83% | 20% | 50% | ➖ | 60% | **54%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 67% | 21% | 50% | ➖ | 60% | **48%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 92% | 57% | 19% | 50% | 42% | **50%** |
 
 <details>
-<summary><b>🧭 Drive</b>: Steer the project, from the idea to shipped versions.</summary>
+<summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
 
-Steps, in order: **1. Specs** (written requirements) → **2. Roadmap** (milestones and dates) → **3. PR flow** (work lands through pull requests)
+Steps, in order: **1. Plans** (business plan and launch plan) → **2. Market analysis** (customers and competitors) → **3. Reviews** (product and technical, with UML diagrams) → **4. Specs** (written requirements) → **5. Financial forecast** (sales, costs, cash) → **6. Pitch deck** (slides for partners and investors)
 
-| Project | 1. Specs | 2. Roadmap | 3. PR flow |
-| --- | :---: | :---: | :---: |
-| Recursive | ✅ | 🟡 | ✅ |
-| Singularity | ✅ | 🟡 | ✅ |
-| Wellbeing | ✅ | 🟡 | ✅ |
-| Portfolio | 🟡 | ⬜ | ✅ |
-| Binko | 🟡 | ⬜ | ✅ |
-| Taillé d'or | ⬜ | ⬜ | 🟡 |
-| Social View | ⬜ | ⬜ | 🟡 |
-| Kanban | ⬜ | ⬜ | ⬜ |
-| Cocktaylz | ⬜ | ⬜ | 🟡 |
-| Forest Run | ⬜ | ⬜ | 🟡 |
-| macOS Ventura | ⬜ | ⬜ | 🟡 |
-| Wordy | ✅ | ⬜ | 🟡 |
+| Project | 1. Plans | 2. Market analysis | 3. Reviews | 4. Specs | 5. Financial forecast | 6. Pitch deck |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Singularity | 🟡 | ⬜ | 🟡 | ✅ | ⬜ | ✅ |
+| Wellbeing | 🟡 | ⬜ | 🟡 | ✅ | ⬜ | ⬜ |
+| Binko | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Lifestyle (coming) | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 
-**Project documents.** The documents behind my big projects, from the business to the code. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
-
-| Document | Binko | Singularity | Wellbeing | Lifestyle (coming) |
-| --- | :---: | :---: | :---: | :---: |
-| 💼 Business plan | ⬜ | 🟡 | ⬜ | ⬜ |
-| 📊 Market analysis | ⬜ | ⬜ | ⬜ | ⬜ |
-| 🔎 Product manager review | ⬜ | 🟡 | 🟡 | ⬜ |
-| 📋 Specs | 🟡 | ✅ | ✅ | ⬜ |
-| 🔧 Technical review | ✅ | 🟡 | 🟡 | 🟡 |
-| 📐 UML and other diagrams | 🟡 | 🟡 | 🟡 | ⬜ |
-| 💶 Financial forecast | ⬜ | ⬜ | ⬜ | ⬜ |
-| 📣 Launch plan | ⬜ | 🟡 | 🟡 | ⬜ |
-| 🎤 Pitch deck | ⬜ | ✅ | ⬜ | ⬜ |
+These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
 
 <details>
 <summary><b>What goes in each document</b></summary>
 
 | Document | Contents | Format |
 | --- | --- | --- |
-| Business plan | How the project earns money: problem, offer, prices, costs, team, funding, next steps | Notion, Word, PDF |
+| Plans | **Business plan:** how the project earns money: problem, offer, prices, costs, team, funding, next steps<br>**Launch plan:** when it opens and where the first users come from: channels, messages, dates, budget | Notion, Word, PDF |
 | Market analysis | Who needs it and who else is there: market size, trends, customer groups, competitors, rules to follow | Notion, Word, PDF |
-| Product manager review | What to build first: users and their needs, what works, gaps, priorities, measures of success | Notion, Word, PDF |
+| Reviews | **Product manager review:** what to build first: users and their needs, what works, gaps, priorities, measures of success<br>**Technical review:** how it is built and what to fix: architecture, data, API, security, tests, speed. With its UML and other diagrams: use case, class, sequence, activity, state, component and deployment, plus the data model and the user journeys | Notion, Word, PDF |
 | Specs | What the product must do: screens, features, rules, limits, quality bar | Notion, Word, PDF |
-| Technical review | How it is built and what to fix: architecture, data, API, security, tests, speed | Notion, Word, PDF |
-| UML and other diagrams | Use case, class, sequence, activity, state, component and deployment diagrams, plus the data model and the user journeys | Notion, PDF |
 | Financial forecast | The next three years: sales, costs, cash and break-even, in a careful and a hopeful case | Excel, PDF |
-| Launch plan | When it opens and where the first users come from: channels, messages, dates, budget | Notion, PDF |
 | Pitch deck | The project in a few slides, for partners and investors | PowerPoint, PDF |
 
 </details>
