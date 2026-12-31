@@ -93,7 +93,7 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | Cocktail browser with search, filters and favourites | React Native (Expo) |
-| [Garage V. Parrot](https://garage-dun.vercel.app) | Garage app: cars for sale, services, reviews, admin | Flutter, Supabase |
+| [Garage V. Parrot](https://garage-flutter.vercel.app) | Garage app: cars for sale, services, reviews, admin | Flutter, Supabase |
 | [StickerSmash](https://sticker-smash-reactnative.vercel.app) | Pick a photo, add stickers, save it | React Native (Expo) |
 | [macOS Ventura on the web](https://ventura-w3c.vercel.app) | The macOS desktop recreated in the browser: dock, windows, apps | HTML, CSS, JavaScript |
 | [Forest Run](https://webrunner-w3c.vercel.app) | A runner game with a level editor | HTML, CSS, JavaScript |
