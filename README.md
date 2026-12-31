@@ -45,7 +45,7 @@ The documents behind my big projects, from the business to the code. Planned for
 
 ## To do next
 
-_Updated on 28 December 2026. Each task starts with its phase: Drive, Docs, Design, Develop, Database or Deploy. The main projects move forward every week, the others every month._
+_Updated on 31 December 2026. Each task starts with its phase: Drive, Docs, Design, Develop, Database or Deploy. The main projects move forward every week, the others every month._
 
 **Recursive**
 - [ ] 🛠️ Develop: make the browser tests of the experience menu pass again
@@ -66,6 +66,7 @@ _Updated on 28 December 2026. Each task starts with its phase: Drive, Docs, Desi
 **Binko**
 - [ ] 🧭 Drive: write the changelog
 - [ ] 📚 Docs: add the guide for AI agents
+- [ ] 🚀 Deploy: add a Google Maps key so the map works in the web version
 
 **Wordy**
 - [ ] 🛠️ Develop: write the first unit tests
