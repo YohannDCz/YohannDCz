@@ -60,7 +60,7 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 </details>
 
 <details>
-<summary><b>Shared features to turn into packages</b> (21, with 14 already a package in at least one project)</summary>
+<summary><b>Shared features</b> (21)</summary>
 
 One package per feature, so every project shares the same code. Most of them start from the TurboStarter base.
 
