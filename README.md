@@ -90,18 +90,18 @@ Where each project stands across the seven phases of its life: **Drive → Docs 
 
 | Project | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | 🗄️ Database | 🚀 Deploy | Overall |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | ➖ | 90% | 93% | 100% | 81% | 90% | 75% | **86%** |
-| [Singularity](https://singularity.blue) | 43% | 100% | 100% | 100% | 100% | 80% | 80% | **85%** |
-| [Wellbeing](https://www.wellbeing.pink) | 21% | 100% | 93% | 100% | 94% | 100% | 83% | **81%** |
-| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 75% | 56% | 90% | 60% | **73%** |
+| [Recursive](https://recursive.gold) | ➖ | 90% | 93% | 80% | 81% | 90% | 75% | **85%** |
+| [Singularity](https://singularity.blue) | 43% | 100% | 100% | 80% | 100% | 80% | 80% | **83%** |
+| [Wellbeing](https://www.wellbeing.pink) | 21% | 100% | 93% | 90% | 94% | 100% | 83% | **81%** |
+| [Portfolio](https://www.dicrescenzo.org) | ➖ | 100% | 71% | 80% | 56% | 90% | 60% | **74%** |
 | Binko | 7% | 60% | 64% | 50% | 88% | 90% | 50% | **59%** |
-| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 36% | 0% | 56% | 70% | 60% | **52%** |
-| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 21% | 0% | 44% | 60% | 60% | **44%** |
-| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 64% | 0% | 25% | ➖ | 40% | **33%** |
-| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 71% | 25% | 56% | ➖ | 50% | **59%** |
-| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 38% | 25% | 50% | ➖ | 60% | **56%** |
-| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 29% | 25% | 50% | ➖ | 60% | **48%** |
-| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 64% | 50% | 19% | 50% | 42% | **50%** |
+| [Taillé d'or](https://airbnb-php.vercel.app) | ➖ | 60% | 36% | 0% | 56% | 70% | 60% | **47%** |
+| [Social View](https://facebook-php.vercel.app) | ➖ | 60% | 21% | 0% | 44% | 60% | 60% | **40%** |
+| [Kanban](https://kanban-react-sepia.vercel.app/) | ➖ | 10% | 64% | 25% | 25% | ➖ | 40% | **34%** |
+| [Cocktaylz](https://cocktaylz-reactnative.vercel.app) | ➖ | 70% | 71% | 13% | 56% | ➖ | 50% | **55%** |
+| [Forest Run](https://webrunner-w3c.vercel.app) | ➖ | 90% | 38% | 13% | 50% | ➖ | 60% | **52%** |
+| [macOS Ventura](https://ventura-w3c.vercel.app) | ➖ | 70% | 29% | 10% | 50% | ➖ | 60% | **43%** |
+| [Wordy](https://wordy-mu-ten.vercel.app) | ➖ | 90% | 64% | 25% | 19% | 50% | 42% | **47%** |
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -242,22 +242,22 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 <details>
 <summary><b>🌍 Diversity</b>: Open the project to everyone, whatever their abilities or language.</summary>
 
-Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
+Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages) → **3. RTL** (right-to-left languages, such as Arabic) → **4. Local formats** (dates, numbers and prices written the local way) → **5. Reduced motion** (fewer animations for people who ask for it)
 
-| Project | 1. A11y | 2. i18n |
-| --- | :---: | :---: |
-| Recursive | ✅ | ✅ |
-| Singularity | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ |
-| Portfolio | 🟡 | ✅ |
-| Binko | ⬜ | ✅ |
-| Taillé d'or | ⬜ | ⬜ |
-| Social View | ⬜ | ⬜ |
-| Kanban | ⬜ | ⬜ |
-| Cocktaylz | 🟡 | ⬜ |
-| Forest Run | 🟡 | ⬜ |
-| macOS Ventura | 🟡 | ⬜ |
-| Wordy | 🟡 | 🟡 |
+| Project | 1. A11y | 2. i18n | 3. RTL | 4. Local formats | 5. Reduced motion |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ |
+| Singularity | ✅ | ✅ | 🟡 | 🟡 | ✅ |
+| Wellbeing | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 |
+| Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ |
+| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Social View | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Kanban | ⬜ | ⬜ | ⬜ | ➖ | ✅ |
+| Cocktaylz | 🟡 | ⬜ | ⬜ | ➖ | ⬜ |
+| Forest Run | 🟡 | ⬜ | ⬜ | ➖ | ⬜ |
+| macOS Ventura | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ |
 
 </details>
 
