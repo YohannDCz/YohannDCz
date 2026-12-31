@@ -6,6 +6,43 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ---
 
+## Project documents
+
+The documents behind my big projects, from the business to the code. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
+
+✅ done · 🟡 partly done · ⬜ not yet
+
+| Document | Binko | Singularity | Wellbeing | Lifestyle (coming) |
+| --- | :---: | :---: | :---: | :---: |
+| 💼 Business plan | ⬜ | 🟡 | ⬜ | ⬜ |
+| 📊 Market analysis | ⬜ | ⬜ | ⬜ | ⬜ |
+| 🔎 Product manager review | ⬜ | 🟡 | 🟡 | ⬜ |
+| 📋 Specs | 🟡 | ✅ | ✅ | ⬜ |
+| 🔧 Technical review | ✅ | 🟡 | 🟡 | 🟡 |
+| 📐 UML and other diagrams | 🟡 | 🟡 | 🟡 | ⬜ |
+| 💶 Financial forecast | ⬜ | ⬜ | ⬜ | ⬜ |
+| 📣 Launch plan | ⬜ | 🟡 | 🟡 | ⬜ |
+| 🎤 Pitch deck | ⬜ | ✅ | ⬜ | ⬜ |
+
+<details>
+<summary><b>What goes in each document</b></summary>
+
+| Document | Contents | Format |
+| --- | --- | --- |
+| Business plan | How the project earns money: problem, offer, prices, costs, team, funding, next steps | Notion, Word, PDF |
+| Market analysis | Who needs it and who else is there: market size, trends, customer groups, competitors, rules to follow | Notion, Word, PDF |
+| Product manager review | What to build first: users and their needs, what works, gaps, priorities, measures of success | Notion, Word, PDF |
+| Specs | What the product must do: screens, features, rules, limits, quality bar | Notion, Word, PDF |
+| Technical review | How it is built and what to fix: architecture, data, API, security, tests, speed | Notion, Word, PDF |
+| UML and other diagrams | Use case, class, sequence, activity, state, component and deployment diagrams, plus the data model and the user journeys | Notion, PDF |
+| Financial forecast | The next three years: sales, costs, cash and break-even, in a careful and a hopeful case | Excel, PDF |
+| Launch plan | When it opens and where the first users come from: channels, messages, dates, budget | Notion, PDF |
+| Pitch deck | The project in a few slides, for partners and investors | PowerPoint, PDF |
+
+</details>
+
+---
+
 ## To do next
 
 _Updated on 28 December 2026. Each task starts with its phase: Drive, Docs, Design, Develop, Database or Deploy. The main projects move forward every week, the others every month._
