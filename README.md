@@ -12,20 +12,20 @@ One package per feature, so every project shares the same code. Most of them sta
 
 ✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
 
-| Feature | Recursive | Singularity | Wellbeing | Binko | Portfolio | Wordy |
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
 | **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
 | **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
 | **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | 🟡 | ⬜ |
-| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | 🟡 | ⬜ |
-| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
+| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
@@ -33,7 +33,7 @@ One package per feature, so every project shares the same code. Most of them sta
 | **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
 | **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
 | **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
+| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
 | **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 
 **Features that belong to one project**
@@ -44,12 +44,15 @@ One package per feature, so every project shares the same code. Most of them sta
 | Singularity | 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check |
 | Wellbeing | Articles and categories, article editor, expert directory, guided sessions with their player, calls with experts, AI coach and guided chat, planner, tracker, favourites, family accounts, search |
 | Binko | Product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges |
-| Portfolio | Project pages with device frames, app preview in an iPhone frame, web terminal, multilingual fields, drag-and-drop ordering, CV page, image uploads, guest mode for the admin panel |
 | Wordy | Offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites |
+| Portfolio | Project pages with device frames, app preview in an iPhone frame, web terminal, multilingual fields, drag-and-drop ordering, CV page, image uploads, guest mode for the admin panel |
 
 ---
 
-## Main projects
+## Projects
+
+<details open>
+<summary><b>Main projects</b> (5)</summary>
 
 Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarter** monorepo: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
 
@@ -59,20 +62,26 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 | [Recursive](https://recursive-ruby.vercel.app) | Web and mobile app, sharing one codebase | Next.js 16 + Expo (React Native), Hono, Drizzle, Better Auth, Supabase, Stripe, AI SDK + OpenAI, Three.js |
 | [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective | Next.js 16, Hono, Drizzle, Better Auth, AI SDK + OpenAI, Three.js |
 | Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days | Flutter, Supabase, RevenueCat, Google Maps |
+| [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries | React Native (Expo), SQLite |
 
-## Medium projects
+</details>
+
+<details>
+<summary><b>Medium projects</b> (6)</summary>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [Portfolio](https://dicrescenzo.dev) | My portfolio in four languages (FR, EN, HI, AR), with its own admin panel | Next.js 16, React 19, Tailwind CSS 4, shadcn/ui, Supabase, Resend |
-| [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries | React Native (Expo), SQLite |
 | [Taillé d'or](https://airbnb-php.vercel.app) | Airbnb-style booking site (school project) | PHP, MariaDB |
 | [Social View](https://facebook-php.vercel.app) | A mini social network built at HETIC | PHP, PostgreSQL |
 | [Garage V. Parrot](https://garage-flutter.vercel.app) | Garage app: cars for sale, services, reviews, admin | Flutter, Supabase |
 | Binko kiosk | Kiosk that recognises products by barcode or photo | React, Scandit, AWS SageMaker |
 | Link sharing | Build and share a page of your links | React Native, Supabase |
 
-## Small projects
+</details>
+
+<details>
+<summary><b>Small projects</b> (12)</summary>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -88,6 +97,8 @@ Wellbeing, The Holistic Recursivity and Singularity are built on a **TurboStarte
 | [Simple Todo](https://github.com/YohannDCz/simpletodo-reactnative) | A simple todo list | React Native (Expo) |
 | [Portfolio 1.0](https://portfolio-ashen-five-41.vercel.app/) | My first portfolio site | React, Vite |
 | [Code archive](https://code-clones.vercel.app/) | My first websites, summer 2022, browsable from one page | HTML, CSS, ES5 |
+
+</details>
 
 Most of these were cleaned up, updated and given tests in December 2026.
 
@@ -106,9 +117,9 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 | [Singularity](https://singularity.blue) | **77%** | 43% | 100% | 100% | 75% | 100% | 50% | 67% | 80% |
 | [Wellbeing](https://www.wellbeing.pink) | **78%** | 21% | 100% | 93% | 83% | 100% | 50% | 100% | 83% |
 | Binko | **55%** | 7% | 60% | 64% | 42% | 86% | 50% | 83% | 50% |
+| [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
 | **Medium** |  |  |  |  |  |  |  |  |  |
 | [Portfolio](https://dicrescenzo.dev) | **69%** | ➖ | 100% | 71% | 75% | 57% | 33% | 92% | 60% |
-| [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
 | [Taillé d'or](https://airbnb-php.vercel.app) | **44%** | ➖ | 60% | 36% | 8% | 57% | 25% | 67% | 60% |
 | [Social View](https://facebook-php.vercel.app) | **38%** | ➖ | 60% | 21% | 8% | 43% | 25% | 58% | 60% |
 | **Archives** | **44%** | ➖ | 60% | 52% | 26% | 41% | 33% | ➖ | 52% |
@@ -157,8 +168,8 @@ Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it loca
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
-| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
 | Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
 | Archives | 75% | 75% | 75% | 50% | 25% |
@@ -178,8 +189,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
-| Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
+| Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
 | Social View | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | 🟡 |
 | Archives | 25% | 38% | 67% | 17% | 75% | 67% | 75% |
@@ -192,8 +203,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Singularity | ✅ | ✅ | ✅ |
 | Wellbeing | ✅ | ✅ | ✅ |
 | Binko | ✅ | ➖ | ➖ |
-| Portfolio | ✅ | ✅ | ✅ |
 | Wordy | ✅ | ✅ | ✅ |
+| Portfolio | ✅ | ✅ | ✅ |
 | Taillé d'or | ✅ | ✅ | ✅ |
 | Social View | ✅ | ✅ | ✅ |
 | Archives | 63% | 75% | 100% |
@@ -253,8 +264,8 @@ Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
 | Singularity | ✅ | ✅ | 🟡 | 🟡 | ✅ | 🟡 |
 | Wellbeing | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
 | Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 | 🟡 |
 | Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ | ✅ |
+| Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 | 🟡 |
 | Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
 | Social View | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
 | Archives | 38% | 0% | 0% | 0% | 25% | 75% |
@@ -272,8 +283,8 @@ Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, f
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Portfolio | ✅ | 🟡 | ⬜ | ✅ | ✅ | ⬜ | 🟡 |
 | Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Portfolio | ✅ | 🟡 | ⬜ | ✅ | ✅ | ⬜ | 🟡 |
 | Taillé d'or | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
 | Social View | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
 | Archives | 100% | 38% | 0% | 75% | 25% | 50% | 0% |
@@ -291,8 +302,8 @@ Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refac
 | Singularity | ⬜ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | Wellbeing | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
 | Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ |
-| Portfolio | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 | Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
+| Portfolio | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 | Taillé d'or | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 | Social View | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 | Archives | 75% | 75% | 50% | 0% | 0% | 0% |
@@ -310,8 +321,8 @@ Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned cha
 | Singularity | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ |
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
-| Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
 | Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ |
+| Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
 | Taillé d'or | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
 | Social View | ✅ | ⬜ | ✅ | 🟡 | 🟡 | 🟡 |
 | Archives | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
@@ -329,8 +340,8 @@ Steps, in order: **1. Build** (production build) → **2. CI** (tests run on eve
 | Singularity | ✅ | ❌ | ✅ | ✅ | 🟡 | ➖ |
 | Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
 | Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
-| Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
 | Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
+| Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
 | Taillé d'or | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
 | Social View | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
 | Archives | 100% | 75% | 100% | 0% | 0% | 0% |
