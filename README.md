@@ -10,7 +10,7 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 ### Shared features
 
-The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[electron-cli](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
+The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[StarterPack](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
 
 The features are grouped by type, in the order I build them. This list and the [D9 steps](#project-status) never overlap: a feature is a part that my projects share, and a step is something a project reaches. What is already a step, such as the database, the languages or the monitoring, is followed there only.
 
@@ -18,39 +18,39 @@ The features are grouped by type, in the order I build them. This list and the [
 
 #### 🧱 1. Foundations
 
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Settings check**: the app refuses to start if a key is missing | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
-| **API**: typed routes, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
-| **UI kit**: buttons, fields, cards and other components | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio | Playbook |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Settings check**: the app refuses to start if a key is missing | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 | ✅ |
+| **API**: typed routes, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 | ✅ |
+| **UI kit**: buttons, fields, cards and other components | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ |
 
 #### 👤 2. Accounts
 
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
-| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
-| **Activity log**: who changed what, and when | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio | Playbook |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 | ✅ |
+| **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ✅ |
+| **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 | 🟡 |
+| **Activity log**: who changed what, and when | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
 #### 🗂️ 3. Content
 
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Blog**: articles written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio | Playbook |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ✅ |
+| **Blog**: articles written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 
 #### 🚀 4. Launch and growth
 
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio | Playbook |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
+| **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 
 ### Project by project
 
@@ -68,7 +68,7 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 | [Singularity](https://singularity-seven-chi.vercel.app) | Creative meditation collective<br>**Own features:** 3D sphere field, scroll animations, arrival loader, practices with the weekly schedule, collective pages with applications, health check | TurboStarter, OpenAI, Three.js |
 | Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days<br>**Own features:** product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges | Flutter, Supabase, RevenueCat, Google Maps |
 | [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries<br>**Own features:** offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites | React Native (Expo), SQLite |
-| [electron-cli](https://github.com/YohannDCz/electron-cli) | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, iOS, macOS, Android, Windows and Linux, cross-platform packages for Expo, Capacitor, React Native desktop, Electron, Tauri, Kotlin Multiplatform, Flutter, .NET MAUI, Avalonia, Skip and Qt, shared tokens and translations, command to add a feature to a project | TypeScript, Swift, Kotlin, C#, Rust, Dart, C++ |
+| [StarterPack](https://github.com/YohannDCz/electron-cli) | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, iOS, macOS, Android, Windows and Linux, cross-platform packages for Expo, Capacitor, React Native desktop, Electron, Tauri, Kotlin Multiplatform, Flutter, .NET MAUI, Avalonia, Skip and Qt, shared tokens and translations, command to add a feature to a project | TypeScript, Swift, Kotlin, C#, Rust, Dart, C++ |
 | Playbook | My personal playbook: one app for my acting, music, sport, social media, coding, belongings and branding (in creation)<br>**Planned features:** one page per area, shared timeline, wiki and media library, concert reservations, posts from my social accounts, iPhone companion app | TurboStarter + Expo (React Native), Neon |
 
 </details>
@@ -124,8 +124,8 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 | [Wellbeing](https://www.wellbeing.pink) | **69%** | 21% | 83% | 78% | 75% | 85% | 44% | 88% | 65% |
 | Binko | **54%** | 7% | 75% | 61% | 44% | 80% | 36% | 75% | 38% |
 | [Wordy](https://wordy-mu-ten.vercel.app) | **40%** | ➖ | 64% | 50% | 36% | 28% | 25% | 67% | 30% |
-| [Electron](https://github.com/YohannDCz/electron-cli) | **4%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
-| Playbook | **37%** | ➖ | 44% | 61% | 25% | 40% | 6% | 64% | 20% |
+| [StarterPack](https://github.com/YohannDCz/electron-cli) | **4%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
+| Playbook | **34%** | 7% | 44% | 61% | 25% | 40% | 6% | 64% | 20% |
 | **Medium** | **38%** | ➖ | 50% | 36% | 24% | 49% | 24% | 41% | 39% |
 | **Small** | **39%** | ➖ | 53% | 39% | 22% | 49% | 28% | ➖ | 42% |
 
@@ -146,8 +146,8 @@ Steps, in order: **1. Pitch deck** (Drive) → **2. README** (Docs) → **3. Des
 | Wellbeing | **69%** | ⬜ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ | 🟡 |
 | Binko | **63%** | ⬜ | ✅ | ⬜ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
 | Wordy | **67%** | ➖ | ✅ | ⬜ | 🟡 | ✅ | ✅ | ➖ | 🟡 |
-| Electron | **20%** | ⬜ | ✅ | ➖ | ⬜ | ⬜ | ⬜ | ➖ | ➖ |
-| Playbook | **29%** | ➖ | 🟡 | ⬜ | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
+| StarterPack | **20%** | ⬜ | ✅ | ➖ | ⬜ | ⬜ | ⬜ | ➖ | ➖ |
+| Playbook | **25%** | ⬜ | 🟡 | ⬜ | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
 | Medium | **43%** | ➖ | 100% | 17% | 17% | 92% | 0% | 50% | 0% |
 | Small | **47%** | ➖ | 96% | 32% | 0% | 100% | 29% | ➖ | 0% |
 
@@ -165,7 +165,8 @@ The marks come from the blocks below, so they are not counted twice in the perce
 | Singularity | ⬜ | 🟡 | 🟡 |
 | Wellbeing | ⬜ | 🟡 | 🟡 |
 | Binko | ⬜ | ⬜ | 🟡 |
-| Electron | ⬜ | ⬜ | 🟡 |
+| StarterPack | ⬜ | ⬜ | 🟡 |
+| Playbook | ⬜ | ⬜ | 🟡 |
 | Lifestyle (coming) | ⬜ | ⬜ | 🟡 |
 
 **Plan**: **4. Business plan** (offer, prices, costs, funding) → **5. Launch plan** (opening and first users) → **6. Financial forecast** (sales, costs, cash) → **7. Pitch deck** (slides for partners and investors)
@@ -175,7 +176,8 @@ The marks come from the blocks below, so they are not counted twice in the perce
 | Singularity | 🟡 | 🟡 | ⬜ | ✅ |
 | Wellbeing | ⬜ | 🟡 | ⬜ | ⬜ |
 | Binko | ⬜ | ⬜ | ⬜ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ | ⬜ | ⬜ |
 | Lifestyle (coming) | ⬜ | ⬜ | ⬜ | ⬜ |
 
 These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 1 January 2027._
@@ -209,7 +211,7 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
-| Electron | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
+| StarterPack | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
 | Playbook | 🟡 | ✅ | ✅ | ⬜ | ✅ |
 | Medium | 100% | 100% | 67% | 58% | 17% |
 | Small | 96% | 83% | 75% | 50% | 8% |
@@ -223,7 +225,7 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 | Wellbeing | ⬜ | 🟡 | ✅ | ✅ |
 | Binko | ✅ | ✅ | ✅ | ➖ |
 | Wordy | ⬜ | ⬜ | ➖ | ➖ |
-| Electron | ➖ | ➖ | ➖ | ➖ |
+| StarterPack | ➖ | ➖ | ➖ | ➖ |
 | Playbook | ⬜ | ⬜ | ➖ | ⬜ |
 | Medium | 8% | 17% | 17% | ➖ |
 | Small | 0% | ➖ | ➖ | ➖ |
@@ -244,7 +246,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ⬜ | ✅ | ✅ | ✅ | 🟡 |
 | Binko | ⬜ | ⬜ | ✅ | 🟡 | 🟡 |
 | Wordy | ⬜ | ⬜ | ✅ | 🟡 | ✅ |
-| Electron | ➖ | ➖ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ➖ | ➖ | ⬜ | ⬜ | ⬜ |
 | Playbook | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
 | Medium | 0% | 17% | 50% | 42% | 25% |
 | Small | 0% | 32% | 45% | 40% | 10% |
@@ -258,12 +260,12 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | ✅ | 🟡 |
 | Binko | ✅ | ✅ | ✅ | 🟡 |
 | Wordy | ✅ | 🟡 | 🟡 | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
 | Playbook | 🟡 | ✅ | 🟡 | ✅ |
 | Medium | 70% | 58% | 42% | 25% |
 | Small | 77% | 55% | 55% | 32% |
 
-**6. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
+**6. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project. Playbook is designed for phone and desktop, and its tablet view is still to check.
 
 | Project | 📱 Phone | 📲 Tablet | 🖥️ Desktop |
 | --- | :---: | :---: | :---: |
@@ -272,6 +274,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | ✅ |
 | Binko | ✅ | ➖ | ➖ |
 | Wordy | ✅ | ✅ | ✅ |
+| Playbook | 🟡 | ⬜ | 🟡 |
 | Medium | 100% | 90% | 83% |
 | Small | 82% | 86% | 92% |
 
@@ -331,7 +334,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | 🟡 |
 | Binko | ✅ | 🟡 | ✅ |
 | Wordy | 🟡 | ➖ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ |
 | Playbook | ⬜ | 🟡 | ⬜ |
 | Medium | 17% | 38% | 17% |
 | Small | 0% | 50% | 0% |
@@ -345,7 +348,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | 🟡 | ✅ |
 | Binko | ⬜ | 🟡 | ⬜ |
 | Wordy | 🟡 | 🟡 | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ |
 | Playbook | 🟡 | ⬜ | ✅ |
 | Medium | 25% | 25% | 13% |
 | Small | 33% | 27% | 20% |
@@ -359,7 +362,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | 🟡 | 🟡 |
 | Binko | 🟡 | ⬜ |
 | Wordy | ⬜ | ✅ |
-| Electron | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ |
 | Playbook | ⬜ | ⬜ |
 | Medium | 10% | 50% |
 | Small | 17% | 54% |
@@ -378,7 +381,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | 🟡 | ✅ |
 | Binko | ✅ | ✅ | ✅ | ✅ |
 | Wordy | 🟡 | ✅ | ➖ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
 | Playbook | ✅ | 🟡 | 🟡 | 🟡 |
 | Medium | 75% | 92% | 100% | 0% |
 | Small | 67% | 100% | ➖ | 0% |
@@ -392,7 +395,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | ⬜ | ✅ |
 | Wordy | ⬜ | ⬜ | ⬜ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
 | Playbook | 🟡 | ⬜ | ⬜ | ⬜ |
 | Medium | 100% | 100% | 0% | 8% |
 | Small | 83% | 67% | 17% | 0% |
@@ -406,7 +409,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | 🟡 | 🟡 |
 | Binko | 🟡 | 🟡 |
 | Wordy | 🟡 | 🟡 |
-| Electron | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ |
 | Playbook | 🟡 | 🟡 |
 | Medium | 17% | 38% |
 | Small | 46% | 61% |
@@ -443,7 +446,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ⬜ | 🟡 |
 | Binko | 🟡 | 🟡 | ⬜ |
 | Wordy | ⬜ | ✅ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ |
 | Playbook | ⬜ | ⬜ | ⬜ |
 | Medium | 17% | 0% | 10% |
 | Small | 0% | 29% | 17% |
@@ -457,7 +460,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | 🟡 | 🟡 | ⬜ |
 | Binko | ✅ | 🟡 | ⬜ |
 | Wordy | ⬜ | 🟡 | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ |
 | Playbook | ⬜ | ⬜ | ⬜ |
 | Medium | 50% | 42% | 0% |
 | Small | 54% | 50% | 0% |
@@ -471,7 +474,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ⬜ |
 | Binko | ➖ | ⬜ |
 | Wordy | 🟡 | ⬜ |
-| Electron | ➖ | ⬜ |
+| StarterPack | ➖ | ⬜ |
 | Playbook | 🟡 | ⬜ |
 | Medium | 60% | 0% |
 | Small | 50% | ➖ |
@@ -490,7 +493,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | ✅ | 🟡 |
 | Wordy | 🟡 | ➖ | ➖ | 🟡 |
-| Electron | ➖ | ➖ | ➖ | ➖ |
+| StarterPack | ➖ | ➖ | ➖ | ➖ |
 | Playbook | ✅ | ✅ | ✅ | ⬜ |
 | Medium | 75% | 17% | 50% | 58% |
 | Small | ➖ | ➖ | ➖ | ➖ |
@@ -504,7 +507,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ✅ | 🟡 | 🟡 |
 | Binko | ✅ | 🟡 | 🟡 | 🟡 |
 | Wordy | ➖ | ✅ | ➖ | ➖ |
-| Electron | ➖ | ➖ | ➖ | ➖ |
+| StarterPack | ➖ | ➖ | ➖ | ➖ |
 | Playbook | ✅ | ⬜ | 🟡 | ➖ |
 | Medium | 50% | 50% | 8% | 13% |
 | Small | ➖ | ➖ | ➖ | ➖ |
@@ -523,7 +526,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ❌ | ✅ | ✅ | 🟡 |
 | Binko | ✅ | ❌ | ➖ | ➖ | 🟡 |
 | Wordy | ✅ | ⬜ | ✅ | ⬜ | 🟡 |
-| Electron | ⬜ | ⬜ | ➖ | ➖ | ➖ |
+| StarterPack | ⬜ | ⬜ | ➖ | ➖ | ➖ |
 | Playbook | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
 | Medium | 100% | 50% | 100% | 17% | 0% |
 | Small | 100% | 67% | 92% | 0% | 0% |
@@ -537,7 +540,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Wellbeing | ✅ | ⬜ | 🟡 | ⬜ | ✅ |
 | Binko | ⬜ | ⬜ | ⬜ | ⬜ | ✅ |
 | Wordy | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Playbook | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ |
 | Medium | 0% | 0% | 50% | 0% | 40% |
 | Small | 0% | 0% | 50% | ➖ | 100% |
