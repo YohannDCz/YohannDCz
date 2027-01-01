@@ -99,7 +99,7 @@ _Most of the medium and small projects were cleaned up, updated and given tests 
 
 ## Project status
 
-Where each project stands across the eight phases of its life: **Drive → Docs → Design → Diversity → Develop → Differentiate → Database → Deploy**. Each phase is split into ordered steps, detailed in the tables below. Percentages count a done step as 1 and a partial step as ½, and leave out steps that don't apply.
+Where each project stands across the eight phases of its life: **Drive → Docs → Design → Diversity → Develop → Differentiate → Database → Deploy**. Each phase is split into ordered steps, detailed in the tables below. The method has its own page: **[the D9 system](https://github.com/YohannDCz/YohannDCz/tree/main/d9)**. Percentages count a done step as 1 and a partial step as ½, and leave out steps that don't apply.
 
 ✅ done · 🟡 partly done · ❌ set up but failing · ⬜ not yet · ➖ doesn't apply
 
