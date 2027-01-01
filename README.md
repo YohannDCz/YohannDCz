@@ -125,7 +125,7 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 Steps, in order: **1. Pitch deck** (Drive) → **2. README** (Docs) → **3. Design mockup** (Design) → **4. i18n** (Diversity) → **5. Features** (Develop) → **6. Offline** (Differentiate) → **7. Hosted database** (Database) → **8. Store deployment** (Deploy)
 
-| Project | Draft | 1. Pitch deck | 2. README | 3. Mockup | 4. i18n | 5. Features | 6. Offline | 7. Hosted DB | 8. Store deploy |
+| Project | Draft | 1. Pitch deck | 2. README | 3. Design mockup | 4. i18n | 5. Features | 6. Offline | 7. Hosted DB | 8. Store deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | **86%** | ➖ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
 | Singularity | **71%** | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
@@ -178,7 +178,7 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 
 Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Linear** (backlog and changelog together) → **5. License** (what others may do with the code) → **6. Legal notice** (who publishes and hosts it) → **7. Privacy policy** (personal data) → **8. Terms** (rules of use and sale) → **9. Cookie policy** (cookies and trackers)
 
-| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License | 6. Legal | 7. Privacy | 8. Terms | 9. Cookies |
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License | 6. Legal notice | 7. Privacy policy | 8. Terms | 9. Cookie policy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 |
 | Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
