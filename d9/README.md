@@ -245,7 +245,7 @@ Ship it and keep it running.
 
 | Step | What it covers | Done when |
 | --- | --- | --- |
-| **6. Monitoring** | Errors and analytics | A failure in production sends an alert |
+| **6. Monitoring** | Errors and alerts | A failure in production sends an alert |
 | **7. Status** | Know when the site is down | An alert arrives within minutes; a health address alone counts as partial |
 | **8. Rollback** | Back to the previous version | It takes minutes and has been tried; possible but never tried counts as partial |
 | **9. Maintenance** | A clear page during planned work | It can be switched on in minutes, and says when the project is back |

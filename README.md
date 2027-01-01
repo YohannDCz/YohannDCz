@@ -12,7 +12,7 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[electron-cli](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
 
-The features are grouped by type, in the order I build them.
+The features are grouped by type, in the order I build them. This list and the [D9 steps](#project-status) never overlap: a feature is something people use, and a step is something a project reaches. What is already a step, such as the database, the languages or the monitoring, is followed there only.
 
 ✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
 
@@ -20,11 +20,9 @@ The features are grouped by type, in the order I build them.
 
 | Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
-| **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
-| **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
-| **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
+| **Settings check**: the app refuses to start if a key is missing | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
+| **API**: typed routes, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
+| **UI kit**: buttons, fields, cards and other components | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
 
 #### 👤 2. Accounts
 
@@ -34,30 +32,22 @@ The features are grouped by type, in the order I build them.
 | **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+| **Activity log**: who changed what, and when | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-#### 🗂️ 3. Content and contact
+#### 🗂️ 3. Content
 
 | Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
+| **Blog**: articles written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
-| **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
 
-#### 🔍 4. Quality
+#### 🚀 4. Launch and growth
 
 | Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
-| **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-
-#### 🚀 5. Launch and growth
-
-| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
 | **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
@@ -129,7 +119,7 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | **72%** | ➖ | 89% | 89% | 69% | 70% | 44% | 69% | 70% |
+| [Recursive](https://recursive.gold) | **73%** | ➖ | 89% | 89% | 69% | 70% | 50% | 69% | 70% |
 | [Singularity](https://singularity.blue) | **70%** | 43% | 94% | 89% | 69% | 89% | 38% | 57% | 67% |
 | [Wellbeing](https://www.wellbeing.pink) | **69%** | 21% | 83% | 78% | 75% | 85% | 44% | 88% | 65% |
 | Binko | **54%** | 7% | 75% | 61% | 44% | 80% | 36% | 75% | 38% |
@@ -476,7 +466,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 
 | Project | 7. SEO | 8. Newsletter |
 | --- | :---: | :---: |
-| Recursive | ✅ | ⬜ |
+| Recursive | ✅ | 🟡 |
 | Singularity | ✅ | ⬜ |
 | Wellbeing | ✅ | ⬜ |
 | Binko | ➖ | ⬜ |
@@ -538,7 +528,7 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Medium | 100% | 50% | 100% | 17% | 0% |
 | Small | 100% | 67% | 92% | 0% | 0% |
 
-**Operations**: **6. Monitoring** (errors and analytics) → **7. Status** (an alert when the site is down) → **8. Rollback** (back to the previous version in minutes) → **9. Maintenance** (a clear page during planned work) → **10. Feedback** (users can write from inside the project)
+**Operations**: **6. Monitoring** (errors and alerts) → **7. Status** (an alert when the site is down) → **8. Rollback** (back to the previous version in minutes) → **9. Maintenance** (a clear page during planned work) → **10. Feedback** (users can write from inside the project)
 
 | Project | 6. Monitoring | 7. Status | 8. Rollback | 9. Maintenance | 10. Feedback |
 | --- | :---: | :---: | :---: | :---: | :---: |
