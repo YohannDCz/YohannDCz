@@ -12,7 +12,7 @@ Full-stack developer working across web and mobile: Next.js, React Native (Expo)
 
 The features I want to turn into packages: one package per feature, so every project shares the same code. Most of them start from the TurboStarter base, and **[electron-cli](https://github.com/YohannDCz/electron-cli)** will hold their native version for each platform.
 
-The features are grouped by type, in the order I build them. This list and the [D9 steps](#project-status) never overlap: a feature is something people use, and a step is something a project reaches. What is already a step, such as the database, the languages or the monitoring, is followed there only.
+The features are grouped by type, in the order I build them. This list and the [D9 steps](#project-status) never overlap: a feature is a part that my projects share, and a step is something a project reaches. What is already a step, such as the database, the languages or the monitoring, is followed there only.
 
 ✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
 
