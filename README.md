@@ -43,9 +43,9 @@ The features I want to turn into packages: one package per feature, so every pro
 What each project is, with the features that belong only to it.
 
 <details open>
-<summary><b>Main projects</b> (6)</summary>
+<summary><b>Main projects</b> (7)</summary>
 
-Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**.
+Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turborepo + pnpm, **Next.js 16** (App Router) with React 19 and TypeScript, a **Hono** API, **Drizzle ORM** on PostgreSQL, **Better Auth**, i18next, Tailwind CSS and the **Vercel AI SDK**. Playbook starts from the same base.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -55,6 +55,7 @@ Wellbeing, Recursive and Singularity share the same **TurboStarter** base: Turbo
 | Binko | Mobile app that helps sort waste: scan a product, find its bin, see collection points and days<br>**Own features:** product scan, product search, sorting guide, collection map, collection reminders, history, impact, badges | Flutter, Supabase, RevenueCat, Google Maps |
 | [Wordy](https://wordy-mu-ten.vercel.app) | Word explorer in English and French: families, roots, sounds and offline dictionaries<br>**Own features:** offline dictionaries, word search, word families, root and morphology breakdown, respelling and syllables, synonym filters, favourites | React Native (Expo), SQLite |
 | [electron-cli](https://github.com/YohannDCz/electron-cli) | The shared features above as packages, with a native version for each platform (in creation)<br>**Planned features:** one contract per feature, native packages for web, iOS, macOS, Android, Windows and Linux, cross-platform packages for Expo, Capacitor, React Native desktop, Electron, Tauri, Kotlin Multiplatform, Flutter, .NET MAUI, Avalonia, Skip and Qt, shared tokens and translations, command to add a feature to a project | TypeScript, Swift, Kotlin, C#, Rust, Dart, C++ |
+| Playbook | My personal playbook: one app for my acting, music, sport, social media, coding, belongings and branding (in creation)<br>**Planned features:** one page per area, shared timeline, wiki and media library, concert reservations, posts from my social accounts, iPhone companion app | TurboStarter + Expo (React Native), Neon |
 
 </details>
 
@@ -104,20 +105,41 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Main** |  |  |  |  |  |  |  |  |  |
 | [Recursive](https://recursive.gold) | **77%** | ➖ | 90% | 93% | 67% | 79% | 58% | 75% | 75% |
 | [Singularity](https://singularity.blue) | **77%** | 43% | 100% | 100% | 75% | 100% | 50% | 67% | 80% |
 | [Wellbeing](https://www.wellbeing.pink) | **78%** | 21% | 100% | 93% | 83% | 100% | 50% | 100% | 83% |
 | Binko | **55%** | 7% | 60% | 64% | 42% | 86% | 50% | 83% | 50% |
 | [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
-| [electron-cli](https://github.com/YohannDCz/electron-cli) | **5%** | ➖ | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
-| **Medium** |  |  |  |  |  |  |  |  |  |
-| [Portfolio](https://dicrescenzo.dev) | **69%** | ➖ | 100% | 71% | 75% | 57% | 33% | 92% | 60% |
-| [Taillé d'or](https://airbnb-php.vercel.app) | **44%** | ➖ | 60% | 36% | 8% | 57% | 25% | 67% | 60% |
-| [Social View](https://facebook-php.vercel.app) | **38%** | ➖ | 60% | 21% | 8% | 43% | 25% | 58% | 60% |
-| **Archives** | **44%** | ➖ | 60% | 52% | 26% | 41% | 33% | ➖ | 52% |
+| [Electron](https://github.com/YohannDCz/electron-cli) | **5%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
+| Playbook | **43%** | ➖ | 70% | 64% | 33% | 36% | 8% | 67% | 25% |
+| **Medium** | **45%** | ➖ | 68% | 43% | 27% | 54% | 27% | 50% | 50% |
+| **Small** | **43%** | ➖ | 63% | 45% | 23% | 48% | 30% | ➖ | 47% |
 
-**Archives** groups four small projects: [Kanban](https://kanban-react-sepia.vercel.app/), [Cocktaylz](https://cocktaylz-reactnative.vercel.app), [Forest Run](https://webrunner-w3c.vercel.app) and [macOS Ventura](https://ventura-w3c.vercel.app). In every table, its percentages are the average of the four.
+**Medium** and **Small** are calculated: in every table, they show the average of their projects.
+
+- **Medium** (6): Portfolio, Taillé d'or, Social View, Garage V. Parrot, Binko kiosk, Link sharing.
+- **Small** (12): Cocktaylz, Kanban, Forest Run, macOS Ventura, Devjobs, myteam, Pompeii quiz, The Chuck Game, StickerSmash, Simple Todo, Portfolio 1.0, Code archive.
+
+<details open>
+<summary><b>✏️ Draft</b>: The substance of a project, with the essential step of each block below.</summary>
+
+Steps, in order: **1. Pitch deck** (Drive) → **2. README** (Docs) → **3. Design mockup** (Design) → **4. i18n** (Diversity) → **5. Code** (Develop) → **6. Offline** (Differentiate) → **7. Hosted database** (Database) → **8. Store deployment** (Deploy)
+
+| Project | Draft | 1. Pitch deck | 2. README | 3. Design mockup | 4. i18n | 5. Code | 6. Offline | 7. Hosted DB | 8. Store deploy |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | **86%** | ➖ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
+| Singularity | **71%** | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
+| Wellbeing | **69%** | ⬜ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ | 🟡 |
+| Binko | **63%** | ⬜ | ✅ | ⬜ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
+| Wordy | **67%** | ➖ | ✅ | ⬜ | 🟡 | ✅ | ✅ | ➖ | 🟡 |
+| Electron | **20%** | ⬜ | ✅ | ➖ | ⬜ | ⬜ | ⬜ | ➖ | ➖ |
+| Playbook | **29%** | ➖ | 🟡 | ⬜ | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
+| Medium | **43%** | ➖ | 100% | 17% | 17% | 92% | 0% | 50% | 0% |
+| Small | **47%** | ➖ | 96% | 32% | 0% | 100% | 29% | ➖ | 0% |
+
+The marks come from the blocks below, so they are not counted twice in the percentages above.
+
+</details>
 
 <details>
 <summary><b>🧭 Drive</b>: Steer the project with its business and technical documents.</summary>
@@ -129,9 +151,10 @@ Steps, in order: **1. Market analysis** (customers and competitors) → **2. Pro
 | Singularity | ⬜ | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ✅ |
 | Wellbeing | ⬜ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ |
 | Binko | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| Electron | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Lifestyle (coming) | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
 
-These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 31 December 2026._
+These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 1 January 2027._
 
 <details>
 <summary><b>What goes in each document</b></summary>
@@ -162,11 +185,10 @@ Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it loca
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
 | Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
-| electron-cli | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Portfolio | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Taillé d'or | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
-| Social View | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
-| Archives | 75% | 75% | 75% | 50% | 25% |
+| Electron | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
+| Playbook | 🟡 | ✅ | ✅ | ⬜ | ✅ |
+| Medium | 100% | 100% | 67% | 58% | 17% |
+| Small | 96% | 83% | 75% | 50% | 8% |
 
 The Linear marks count the backlog and changelog each project already has.
 
@@ -184,11 +206,10 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
 | Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
 | Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
-| electron-cli | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Portfolio | ⬜ | 🟡 | ✅ | 🟡 | ✅ | ✅ | ✅ |
-| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | ✅ | 🟡 |
-| Social View | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 | 🟡 |
-| Archives | 25% | 38% | 67% | 17% | 75% | 67% | 75% |
+| Electron | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ✅ | ✅ | 🟡 | 🟡 | ✅ | 🟡 |
+| Medium | 17% | 50% | 58% | 25% | 70% | 42% | 42% |
+| Small | 32% | 45% | 55% | 10% | 77% | 40% | 55% |
 
 **5. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
 
@@ -199,10 +220,8 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 | Wellbeing | ✅ | ✅ | ✅ |
 | Binko | ✅ | ➖ | ➖ |
 | Wordy | ✅ | ✅ | ✅ |
-| Portfolio | ✅ | ✅ | ✅ |
-| Taillé d'or | ✅ | ✅ | ✅ |
-| Social View | ✅ | ✅ | ✅ |
-| Archives | 63% | 75% | 100% |
+| Medium | 100% | 90% | 83% |
+| Small | 82% | 86% | 92% |
 
 <table>
   <tr>
@@ -260,11 +279,10 @@ Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
 | Wellbeing | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
 | Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
 | Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ | ✅ |
-| electron-cli | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Portfolio | 🟡 | ✅ | ✅ | ✅ | 🟡 | 🟡 |
-| Taillé d'or | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
-| Social View | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 |
-| Archives | 38% | 0% | 0% | 0% | 25% | 75% |
+| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | ⬜ | ⬜ | 🟡 | ✅ | ⬜ |
+| Medium | 25% | 17% | 17% | 38% | 13% | 50% |
+| Small | 33% | 0% | 0% | 50% | 20% | 54% |
 
 </details>
 
@@ -280,11 +298,10 @@ Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, f
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
 | Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| electron-cli | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Portfolio | ✅ | 🟡 | ⬜ | ✅ | ✅ | ⬜ | 🟡 |
-| Taillé d'or | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Social View | ✅ | ⬜ | ⬜ | ✅ | ✅ | ⬜ | ⬜ |
-| Archives | 100% | 38% | 0% | 75% | 25% | 50% | 0% |
+| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Medium | 92% | 75% | 0% | 100% | 100% | 0% | 8% |
+| Small | 100% | 67% | 0% | 83% | 67% | 17% | 0% |
 
 </details>
 
@@ -300,11 +317,10 @@ Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refac
 | Wellbeing | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
 | Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ |
 | Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
-| electron-cli | ⬜ | ⬜ | ➖ | ⬜ | ⬜ | ⬜ |
-| Portfolio | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
-| Taillé d'or | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Social View | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Archives | 75% | 75% | 50% | 0% | 0% | 0% |
+| Electron | ⬜ | ⬜ | ➖ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Medium | 42% | 50% | 60% | 17% | 0% | 0% |
+| Small | 50% | 54% | 50% | 0% | 29% | 0% |
 
 </details>
 
@@ -320,11 +336,10 @@ Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned cha
 | Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
 | Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ |
-| electron-cli | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Portfolio | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ |
-| Taillé d'or | ✅ | 🟡 | ✅ | 🟡 | 🟡 | 🟡 |
-| Social View | ✅ | ⬜ | ✅ | 🟡 | 🟡 | 🟡 |
-| Archives | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Electron | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ |
+| Medium | 75% | 17% | 58% | 50% | 50% | 50% |
+| Small | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 </details>
 
@@ -340,12 +355,11 @@ Steps, in order: **1. Build** (production build) → **2. CI** (tests run on eve
 | Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
 | Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
 | Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
-| electron-cli | ⬜ | ⬜ | ➖ | ➖ | ⬜ | ➖ |
-| Portfolio | ✅ | ⬜ | ✅ | ✅ | ⬜ | ➖ |
-| Taillé d'or | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
-| Social View | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
-| Archives | 100% | 75% | 100% | 0% | 0% | 0% |
+| Electron | ⬜ | ⬜ | ➖ | ➖ | ⬜ | ➖ |
+| Playbook | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Medium | 100% | 50% | 100% | 17% | 0% | 0% |
+| Small | 100% | 67% | 92% | 0% | 0% | 0% |
 
 </details>
 
-_Filled in from what each repository contains (docs, tests, CI workflows, migrations, deploy config) and from the live sites, as of December 2026._
+_Filled in from what each repository contains (docs, tests, CI workflows, migrations, deploy config) and from the live sites, as of 1 January 2027._
