@@ -105,15 +105,15 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | **71%** | ➖ | 89% | 89% | 63% | 70% | 44% | 69% | 70% |
-| [Singularity](https://singularity.blue) | **69%** | 43% | 94% | 89% | 63% | 89% | 38% | 57% | 67% |
+| [Recursive](https://recursive.gold) | **72%** | ➖ | 89% | 89% | 69% | 70% | 44% | 69% | 70% |
+| [Singularity](https://singularity.blue) | **70%** | 43% | 94% | 89% | 69% | 89% | 38% | 57% | 67% |
 | [Wellbeing](https://www.wellbeing.pink) | **69%** | 21% | 83% | 78% | 75% | 85% | 44% | 88% | 65% |
 | Binko | **54%** | 7% | 75% | 61% | 44% | 80% | 36% | 75% | 38% |
-| [Wordy](https://wordy-mu-ten.vercel.app) | **41%** | ➖ | 64% | 50% | 43% | 28% | 25% | 67% | 30% |
+| [Wordy](https://wordy-mu-ten.vercel.app) | **40%** | ➖ | 64% | 50% | 36% | 28% | 25% | 67% | 30% |
 | [Electron](https://github.com/YohannDCz/electron-cli) | **4%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
 | Playbook | **37%** | ➖ | 44% | 61% | 25% | 40% | 6% | 64% | 20% |
-| **Medium** | **39%** | ➖ | 50% | 36% | 29% | 49% | 24% | 41% | 39% |
-| **Small** | **40%** | ➖ | 53% | 39% | 30% | 49% | 28% | ➖ | 42% |
+| **Medium** | **38%** | ➖ | 50% | 36% | 24% | 49% | 24% | 41% | 39% |
+| **Small** | **39%** | ➖ | 53% | 39% | 22% | 49% | 28% | ➖ | 42% |
 
 **Medium** and **Small** are calculated: in every table, they show the average of their projects.
 
@@ -270,19 +270,19 @@ Steps, in order: **1. User flow** (path from the first screen to the goal) → *
 <details>
 <summary><b>🌍 Diversity</b>: Open the project to everyone, whatever their abilities or language.</summary>
 
-Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages) → **3. RTL** (right-to-left languages, such as Arabic) → **4. Local formats** (dates, numbers and prices written the local way) → **5. Large text** (readable when the text is twice as big) → **6. Reduced motion** (fewer animations for people who ask for it) → **7. Old devices** (smooth on a slow or older phone) → **8. Low connection** (usable on a slow network)
+Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages) → **3. RTL** (right-to-left languages, such as Arabic) → **4. Local formats** (dates, numbers and prices written the local way) → **5. Large text** (readable when the text is twice as big) → **6. Reduced motion** (fewer animations for people who ask for it) → **7. Compatibility** (earlier versions of phones, computers and browsers) → **8. Low connection** (usable on a slow network)
 
-| Project | 1. A11y | 2. i18n | 3. RTL | 4. Local formats | 5. Large text | 6. Reduced motion | 7. Old devices | 8. Low connection |
+| Project | 1. A11y | 2. i18n | 3. RTL | 4. Local formats | 5. Large text | 6. Reduced motion | 7. Compatibility | 8. Low connection |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
-| Singularity | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ⬜ | 🟡 |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | 🟡 | ⬜ |
+| Singularity | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | 🟡 | 🟡 |
 | Wellbeing | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 |
 | Binko | ⬜ | ✅ | ✅ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
-| Wordy | 🟡 | 🟡 | ⬜ | ➖ | 🟡 | ⬜ | 🟡 | ✅ |
+| Wordy | 🟡 | 🟡 | ⬜ | ➖ | 🟡 | ⬜ | ⬜ | ✅ |
 | Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Playbook | 🟡 | ⬜ | ⬜ | 🟡 | ⬜ | ✅ | ⬜ | ⬜ |
-| Medium | 25% | 17% | 17% | 38% | 25% | 13% | 50% | 50% |
-| Small | 33% | 0% | 0% | 50% | 27% | 20% | 67% | 54% |
+| Medium | 25% | 17% | 17% | 38% | 25% | 13% | 10% | 50% |
+| Small | 33% | 0% | 0% | 50% | 27% | 20% | 17% | 54% |
 
 </details>
 

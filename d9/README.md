@@ -111,7 +111,7 @@ Open the project to everyone, whatever their abilities or language.
 | **4. Local formats** | Dates, numbers and prices | They follow the language of the visitor |
 | **5. Large text** | Readable when the text is twice as big | The text follows the size set on the device, and nothing overflows or is cut |
 | **6. Reduced motion** | Fewer animations for people who ask for it | Animations follow the system setting |
-| **7. Old devices** | Smooth on a slow or older phone | On a processor slowed down six times, the page is blocked for less than 0.6 seconds; up to 2 seconds counts as partial |
+| **7. Compatibility** | Earlier versions of iOS, Android, macOS, Windows and the browsers | The oldest supported version of each is written down and has been tested; a minimum without a test, or a test on recent versions only, counts as partial |
 | **8. Low connection** | Usable on a slow network | The main content shows in about 2.5 seconds on a simulated slow 4G, or works on the device |
 
 ### 🛠️ Develop
@@ -195,7 +195,7 @@ For one project. Replace each ⬜ as the project moves forward.
 | 🧭 Drive | ⬜ Market analysis · ⬜ Product review · ⬜ Technical review · ⬜ Business plan · ⬜ Launch plan · ⬜ Financial forecast · ⬜ Pitch deck |
 | 📚 Docs | ⬜ README · ⬜ Setup · ⬜ Architecture · ⬜ Linear · ⬜ License · ⬜ Legal notice · ⬜ Privacy policy · ⬜ Terms · ⬜ Cookie policy |
 | 🎨 Design | ⬜ User flow · ⬜ Mockups · ⬜ Tokens · ⬜ Design system · ⬜ Empty states · ⬜ Responsive · ⬜ Theming · ⬜ Animations · ⬜ Store visuals |
-| 🌍 Diversity | ⬜ A11y · ⬜ i18n · ⬜ RTL · ⬜ Local formats · ⬜ Large text · ⬜ Reduced motion · ⬜ Old devices · ⬜ Low connection |
+| 🌍 Diversity | ⬜ A11y · ⬜ i18n · ⬜ RTL · ⬜ Local formats · ⬜ Large text · ⬜ Reduced motion · ⬜ Compatibility · ⬜ Low connection |
 | 🛠️ Develop | ⬜ Features · ⬜ Scheduled · ⬜ Lint & types · ⬜ Debug · ⬜ Unit · ⬜ Integration · ⬜ E2E · ⬜ Coverage · ⬜ Security · ⬜ Updates |
 | ✨ Differentiate | ⬜ Performance · ⬜ Refactoring · ⬜ SEO · ⬜ AI features · ⬜ Offline · ⬜ Lite version · ⬜ Shortcuts · ⬜ Newsletter |
 | 🗄️ Database | ⬜ Schema · ⬜ Migrations · ⬜ Seeds · ⬜ Database rules · ⬜ Hosted · ⬜ Populate · ⬜ Backups · ⬜ Export & delete |
