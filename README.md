@@ -16,31 +16,48 @@ The features are grouped by type, in the order I build them.
 
 ✅ already a package · 🟡 built inside the app, to extract · ⬜ not in the project
 
+#### 🧱 1. Foundations
+
 | Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🧱 **1. Foundations** | | | | | | |
 | **Database**: schema, migrations, seeds | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
 | **Neon connection**: one access point to the hosted database | ✅ | ⬜ | ✅ | 🟡 | ⬜ | 🟡 |
 | **API**: typed routes, access checks, rate limits | ✅ | ✅ | ✅ | ⬜ | 🟡 | 🟡 |
 | **UI kit**: components, tokens, themes | ✅ | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
 | **Languages**: translations and local formats | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| 👤 **2. Accounts** | | | | | | |
+
+#### 👤 2. Accounts
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Email**: templates and sending | ✅ | ✅ | ✅ | ⬜ | ⬜ | 🟡 |
 | **Sign-in**: email, magic link, passkeys, two-factor, Google and Apple | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Organizations**: teams, members, invitations, roles | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Admin panel**: users, customers, organizations, content | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
-| 🗂️ **3. Content and contact** | | | | | | |
+
+#### 🗂️ 3. Content and contact
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **File storage**: uploads and images | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
 | **Blog and legal pages**: content written in files | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Contact form**: message sent by email | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ | 🟡 |
 | **Notifications**: reminders and alerts on the phone | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
 | **AI**: chat and assistants | 🟡 | 🟡 | 🟡 | 🟡 | ⬜ | ⬜ |
-| 🔍 **4. Quality** | | | | | | |
+
+#### 🔍 4. Quality
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Browser tests**: shared test pages and helpers | 🟡 | 🟡 | ✅ | ⬜ | ⬜ | ⬜ |
 | **Monitoring**: errors and alerts | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Feature flags**: switch a feature on or off | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
 | **Analytics**: visits and events | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ |
-| 🚀 **5. Launch and growth** | | | | | | |
+
+#### 🚀 5. Launch and growth
+
+| Feature | Recursive | Singularity | Wellbeing | Binko | Wordy | Portfolio |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Waitlist**: sign up before the launch | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
 | **Billing**: plans, checkout, subscriptions | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
 | **Onboarding and paywall**: first steps in the mobile app | 🟡 | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
