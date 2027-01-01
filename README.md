@@ -105,15 +105,15 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | **77%** | ➖ | 90% | 93% | 67% | 79% | 58% | 75% | 75% |
-| [Singularity](https://singularity.blue) | **77%** | 43% | 100% | 100% | 75% | 100% | 50% | 67% | 80% |
-| [Wellbeing](https://www.wellbeing.pink) | **78%** | 21% | 100% | 93% | 83% | 100% | 50% | 100% | 83% |
-| Binko | **55%** | 7% | 60% | 64% | 42% | 86% | 50% | 83% | 50% |
-| [Wordy](https://wordy-mu-ten.vercel.app) | **49%** | ➖ | 90% | 64% | 40% | 21% | 33% | 67% | 42% |
+| [Recursive](https://recursive.gold) | **77%** | ➖ | 89% | 93% | 67% | 75% | 58% | 75% | 75% |
+| [Singularity](https://singularity.blue) | **77%** | 43% | 94% | 100% | 75% | 100% | 50% | 67% | 80% |
+| [Wellbeing](https://www.wellbeing.pink) | **76%** | 21% | 83% | 93% | 83% | 94% | 50% | 100% | 83% |
+| Binko | **59%** | 7% | 75% | 64% | 42% | 88% | 50% | 83% | 50% |
+| [Wordy](https://wordy-mu-ten.vercel.app) | **46%** | ➖ | 64% | 64% | 40% | 21% | 33% | 67% | 42% |
 | [Electron](https://github.com/YohannDCz/electron-cli) | **5%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
-| Playbook | **43%** | ➖ | 70% | 64% | 33% | 36% | 8% | 67% | 25% |
-| **Medium** | **45%** | ➖ | 68% | 43% | 27% | 54% | 27% | 50% | 50% |
-| **Small** | **43%** | ➖ | 63% | 45% | 23% | 48% | 30% | ➖ | 47% |
+| Playbook | **40%** | ➖ | 44% | 64% | 33% | 38% | 8% | 67% | 25% |
+| **Medium** | **44%** | ➖ | 50% | 43% | 27% | 55% | 27% | 50% | 50% |
+| **Small** | **42%** | ➖ | 53% | 45% | 23% | 48% | 30% | ➖ | 47% |
 
 **Medium** and **Small** are calculated: in every table, they show the average of their projects.
 
@@ -123,9 +123,9 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 <details open>
 <summary><b>✏️ Draft</b>: The substance of a project, with the essential step of each block below.</summary>
 
-Steps, in order: **1. Pitch deck** (Drive) → **2. README** (Docs) → **3. Design mockup** (Design) → **4. i18n** (Diversity) → **5. Code** (Develop) → **6. Offline** (Differentiate) → **7. Hosted database** (Database) → **8. Store deployment** (Deploy)
+Steps, in order: **1. Pitch deck** (Drive) → **2. README** (Docs) → **3. Design mockup** (Design) → **4. i18n** (Diversity) → **5. Features** (Develop) → **6. Offline** (Differentiate) → **7. Hosted database** (Database) → **8. Store deployment** (Deploy)
 
-| Project | Draft | 1. Pitch deck | 2. README | 3. Design mockup | 4. i18n | 5. Code | 6. Offline | 7. Hosted DB | 8. Store deploy |
+| Project | Draft | 1. Pitch deck | 2. README | 3. Mockup | 4. i18n | 5. Features | 6. Offline | 7. Hosted DB | 8. Store deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Recursive | **86%** | ➖ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
 | Singularity | **71%** | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ➖ |
@@ -176,21 +176,21 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 <details>
 <summary><b>📚 Docs</b>: Explain the project, what is planned and what has changed.</summary>
 
-Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Linear** (backlog and changelog together) → **5. License** (terms of use)
+Steps, in order: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Linear** (backlog and changelog together) → **5. License** (what others may do with the code) → **6. Legal notice** (who publishes and hosts it) → **7. Privacy policy** (personal data) → **8. Terms** (rules of use and sale) → **9. Cookie policy** (cookies and trackers)
 
-| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
-| Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
-| Electron | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Playbook | 🟡 | ✅ | ✅ | ⬜ | ✅ |
-| Medium | 100% | 100% | 67% | 58% | 17% |
-| Small | 96% | 83% | 75% | 50% | 8% |
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License | 6. Legal | 7. Privacy | 8. Terms | 9. Cookies |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | 🟡 | ✅ | ✅ |
+| Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ | ✅ | ✅ | ✅ | ➖ |
+| Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ➖ | ➖ |
+| Electron | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | 🟡 | ✅ | ✅ | ⬜ | ✅ | ⬜ | ⬜ | ➖ | ⬜ |
+| Medium | 100% | 100% | 67% | 58% | 17% | 8% | 17% | 17% | ➖ |
+| Small | 96% | 83% | 75% | 50% | 8% | 0% | ➖ | ➖ | ➖ |
 
-The Linear marks count the backlog and changelog each project already has.
+The Linear marks count the backlog and changelog each project already has. The four legal steps are ➖ when a project doesn't need the page.
 
 </details>
 
@@ -289,19 +289,37 @@ Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages)
 <details>
 <summary><b>🛠️ Develop</b>: Write the code, then make it reliable.</summary>
 
-Steps, in order: **1. Code** (features built) → **2. Lint & types** (linter, formatter, type checks) → **3. Debug** (logging, error handling, debug tools) → **4. Unit** (unit tests) → **5. Integration** (tests across modules, API or database) → **6. E2E** (end-to-end tests in a browser or device) → **7. Coverage** (coverage threshold)
+Steps, in order: **1. Features** (everything planned is built) → **2. Scheduled** (syncs and jobs that run by themselves) → **3. Lint & types** (linter, formatter, type checks) → **4. Debug** (logging, error handling, debug tools) → **5. Unit** (unit tests) → **6. Integration** (tests across modules, API or database) → **7. E2E** (end-to-end tests in a browser or device) → **8. Coverage** (coverage threshold)
 
-| Project | 1. Code | 2. Lint & types | 3. Debug | 4. Unit | 5. Integration | 6. E2E | 7. Coverage |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Wordy | ✅ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Playbook | 🟡 | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Medium | 92% | 75% | 0% | 100% | 100% | 0% | 8% |
-| Small | 100% | 67% | 0% | 83% | 67% | 17% | 0% |
+| Project | 1. Features | 2. Scheduled | 3. Lint & types | 4. Debug | 5. Unit | 6. Integration | 7. E2E | 8. Coverage |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Singularity | ✅ | ➖ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Wordy | ✅ | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Medium | 92% | 100% | 75% | 0% | 100% | 100% | 0% | 8% |
+| Small | 100% | ➖ | 67% | 0% | 83% | 67% | 17% | 0% |
+
+**2. Scheduled, sync by sync.** What runs by itself in each project, checked in the code on 1 January 2027. The others have nothing to keep in sync yet.
+
+| Project | What runs by itself | When |
+| --- | --- | --- |
+| Recursive | Euro to dollar rate | Every hour |
+| | Tracks, between the device and the account | At sign-in and after each change |
+| | Payments | As they happen |
+| Wellbeing | Articles and reviews | Every 1 to 5 minutes |
+| | Home page | Every hour |
+| | Payments | As they happen |
+| Binko | Clean-up of old searches | Every day |
+| | Collection reminders | On the days chosen by the user |
+| | Subscriptions | As they change |
+| Playbook | Projects, from my portfolio | Every day |
+| | Social posts | Every day, once the accounts are connected |
+| Portfolio (Medium) | Pages, from the database | Every minute |
+| | Project dates, from GitHub | Every day |
 
 </details>
 

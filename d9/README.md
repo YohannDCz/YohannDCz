@@ -1,6 +1,6 @@
 # The D9 system
 
-D9 is how I follow a project from the first idea to the store: **nine blocks that all start with D**. The first one, Draft, is the substance of the project. The eight others go into detail, in 50 steps.
+D9 is how I follow a project from the first idea to the store: **nine blocks that all start with D**. The first one, Draft, is the substance of the project. The eight others go into detail, in 55 steps.
 
 **Draft → Drive → Docs → Design → Diversity → Develop → Differentiate → Database → Deploy**
 
@@ -18,10 +18,10 @@ The D9 status of all my projects is on [my profile](https://github.com/YohannDCz
 | --- | --- | :---: | --- |
 | ✏️ **Draft** | What is the substance of the project? | 8 | |
 | 🧭 **Drive** | Is it worth building, and how? | 7 | Pitch deck |
-| 📚 **Docs** | Can someone else understand it? | 5 | README |
+| 📚 **Docs** | Can someone else understand it? | 9 | README |
 | 🎨 **Design** | What does it look and feel like? | 7 | Design mockup |
 | 🌍 **Diversity** | Who could be left out? | 6 | i18n |
-| 🛠️ **Develop** | Does it work, and keep working? | 7 | Code |
+| 🛠️ **Develop** | Does it work, and keep working? | 8 | Features |
 | ✨ **Differentiate** | Why choose this one? | 6 | Offline |
 | 🗄️ **Database** | Is the data sound and safe? | 6 | Hosted database |
 | 🚀 **Deploy** | Can people use it today? | 6 | Store deployment |
@@ -38,8 +38,8 @@ Draft has no steps of its own. It takes the essential step of each of the eight 
 | ⬜ | Not yet | 0 |
 | ➖ | Doesn't apply | Left out |
 
-- **A block** is the average of its steps. For example, Docs with ✅ 🟡 ✅ 🟡 ⬜ is 3 out of 5, so 60%.
-- **Overall** is the average of all the steps together, not the average of the blocks: a block with seven steps weighs more than a block with five.
+- **A block** is the average of its steps. For example, five steps marked ✅ 🟡 ✅ 🟡 ⬜ make 3 out of 5, so 60%.
+- **Overall** is the average of all the steps together, not the average of the blocks: a block with nine steps weighs more than a block with six.
 - **Draft** has its own percentage. It is not added to Overall, because its steps are already counted in their blocks.
 - **A group of small projects** can share one row: the average of all its projects.
 
@@ -77,7 +77,11 @@ Explain the project, what is planned and what has changed.
 | **2. Setup** | How to run it locally | Someone else can start it by following the steps |
 | **3. Architecture** | How the code is organised | The folders and main parts are described |
 | **4. Linear** | Backlog and changelog together | Both exist and are up to date; only one counts as partial |
-| **5. License** | Terms of use | A licence file says what others may do with it |
+| **5. License** | What others may do with the code | A licence file says it |
+| **6. Legal notice** | Who publishes the project and who hosts it | The publisher and the host are named, with their contact details |
+| **7. Privacy policy** | Which personal data is collected, why and for how long | It matches what the project really collects; a project that collects nothing gets ➖ |
+| **8. Terms** | Rules for using it, and for buying | They cover accounts, payments and cancelling, when the project has them |
+| **9. Cookie policy** | Cookies and other trackers | Each one is listed with its purpose, and refusing the optional ones is as easy as accepting; no cookies gets ➖ |
 
 ### 🎨 Design
 
@@ -112,13 +116,14 @@ Write the code, then make it reliable.
 
 | Step | What it covers | Done when |
 | --- | --- | --- |
-| **1. Code** ✏️ | Features built | Every planned feature of this version works |
-| **2. Lint & types** | Linter, formatter, type checks | They run without errors |
-| **3. Debug** | Logging, error handling, debug tools | Errors are caught, logged and easy to trace |
-| **4. Unit** | Unit tests | The main rules are tested one by one |
-| **5. Integration** | Tests across modules, API or database | The parts are tested together |
-| **6. E2E** | End-to-end tests in a browser or device | The main journey is tested like a real user |
-| **7. Coverage** | Coverage threshold | A minimum is set, and a change that goes below it is refused |
+| **1. Features** ✏️ | Everything planned is built | Every planned feature of this version works |
+| **2. Scheduled** | Syncs and jobs that run by themselves: daily jobs, refreshed data, payments, reminders | Each one is listed with how often it runs, and runs without anyone starting it; part of them counts as partial |
+| **3. Lint & types** | Linter, formatter, type checks | They run without errors |
+| **4. Debug** | Logging, error handling, debug tools | Errors are caught, logged and easy to trace |
+| **5. Unit** | Unit tests | The main rules are tested one by one |
+| **6. Integration** | Tests across modules, API or database | The parts are tested together |
+| **7. E2E** | End-to-end tests in a browser or device | The main journey is tested like a real user |
+| **8. Coverage** | Coverage threshold | A minimum is set, and a change that goes below it is refused |
 
 ### ✨ Differentiate
 
@@ -172,12 +177,12 @@ For one project. Replace each ⬜ as the project moves forward.
 
 | Block | Steps |
 | --- | --- |
-| ✏️ Draft | ⬜ Pitch deck · ⬜ README · ⬜ Design mockup · ⬜ i18n · ⬜ Code · ⬜ Offline · ⬜ Hosted database · ⬜ Store deployment |
+| ✏️ Draft | ⬜ Pitch deck · ⬜ README · ⬜ Design mockup · ⬜ i18n · ⬜ Features · ⬜ Offline · ⬜ Hosted database · ⬜ Store deployment |
 | 🧭 Drive | ⬜ Market analysis · ⬜ Product review · ⬜ Technical review · ⬜ Business plan · ⬜ Launch plan · ⬜ Financial forecast · ⬜ Pitch deck |
-| 📚 Docs | ⬜ README · ⬜ Setup · ⬜ Architecture · ⬜ Linear · ⬜ License |
+| 📚 Docs | ⬜ README · ⬜ Setup · ⬜ Architecture · ⬜ Linear · ⬜ License · ⬜ Legal notice · ⬜ Privacy policy · ⬜ Terms · ⬜ Cookie policy |
 | 🎨 Design | ⬜ Mockups · ⬜ Tokens · ⬜ UI kit · ⬜ Design system · ⬜ Responsive · ⬜ Theming · ⬜ Animations |
 | 🌍 Diversity | ⬜ A11y · ⬜ i18n · ⬜ RTL · ⬜ Local formats · ⬜ Reduced motion · ⬜ Low connection |
-| 🛠️ Develop | ⬜ Code · ⬜ Lint & types · ⬜ Debug · ⬜ Unit · ⬜ Integration · ⬜ E2E · ⬜ Coverage |
+| 🛠️ Develop | ⬜ Features · ⬜ Scheduled · ⬜ Lint & types · ⬜ Debug · ⬜ Unit · ⬜ Integration · ⬜ E2E · ⬜ Coverage |
 | ✨ Differentiate | ⬜ Performance · ⬜ Refactoring · ⬜ SEO · ⬜ AI features · ⬜ Offline · ⬜ Lite version |
 | 🗄️ Database | ⬜ Schema · ⬜ Migrations · ⬜ Seeds · ⬜ Access rules · ⬜ Hosted · ⬜ Populate |
 | 🚀 Deploy | ⬜ Build · ⬜ CI · ⬜ Hosting · ⬜ Domain · ⬜ Monitoring · ⬜ Stores |
