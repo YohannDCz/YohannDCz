@@ -119,15 +119,15 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | **73%** | ➖ | 89% | 89% | 69% | 70% | 50% | 69% | 70% |
-| [Singularity](https://singularity.blue) | **70%** | 43% | 94% | 89% | 69% | 89% | 38% | 57% | 67% |
-| [Wellbeing](https://www.wellbeing.pink) | **69%** | 21% | 83% | 78% | 75% | 85% | 44% | 88% | 65% |
-| Binko | **54%** | 7% | 75% | 61% | 44% | 80% | 36% | 75% | 38% |
-| [Wordy](https://wordy-mu-ten.vercel.app) | **40%** | ➖ | 64% | 50% | 36% | 28% | 25% | 67% | 30% |
-| [StarterPack](https://github.com/YohannDCz/electron-cli) | **4%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
-| Playbook | **34%** | 7% | 44% | 61% | 25% | 40% | 6% | 64% | 20% |
-| **Medium** | **38%** | ➖ | 50% | 36% | 24% | 49% | 24% | 41% | 39% |
-| **Small** | **39%** | ➖ | 53% | 39% | 22% | 49% | 28% | ➖ | 42% |
+| [Recursive](https://recursive.gold) | **72%** | ➖ | 86% | 90% | 70% | 73% | 50% | 67% | 64% |
+| [Singularity](https://singularity.blue) | **66%** | 39% | 82% | 90% | 70% | 90% | 35% | 56% | 60% |
+| [Wellbeing](https://www.wellbeing.pink) | **67%** | 22% | 86% | 80% | 70% | 86% | 45% | 83% | 59% |
+| Binko | **52%** | 11% | 75% | 65% | 40% | 77% | 33% | 72% | 33% |
+| [Wordy](https://wordy-mu-ten.vercel.app) | **40%** | ➖ | 56% | 55% | 39% | 35% | 20% | 63% | 27% |
+| [StarterPack](https://github.com/YohannDCz/electron-cli) | **4%** | 6% | 29% | 0% | 0% | 0% | 0% | ➖ | 0% |
+| Playbook | **34%** | 6% | 40% | 65% | 25% | 45% | 10% | 63% | 20% |
+| **Medium** | **39%** | ➖ | 43% | 40% | 32% | 53% | 22% | 39% | 38% |
+| **Small** | **40%** | ➖ | 43% | 44% | 30% | 54% | 26% | ➖ | 42% |
 
 **Medium** and **Small** are calculated: in every table, they show the average of their projects.
 
@@ -169,9 +169,20 @@ The marks come from the blocks below, so they are not counted twice in the perce
 | Playbook | ⬜ | ⬜ | 🟡 |
 | Lifestyle (coming) | ⬜ | ⬜ | 🟡 |
 
-**Plan**: **4. Business plan** (offer, prices, costs, funding) → **5. Launch plan** (opening and first users) → **6. Financial forecast** (sales, costs, cash) → **7. Pitch deck** (slides for partners and investors)
+**Validate**: **4. Name check** (is the name free: domain, stores, trademarks) → **5. User tests** (real people try it)
 
-| Project | 4. Business plan | 5. Launch plan | 6. Financial forecast | 7. Pitch deck |
+| Project | 4. Name check | 5. User tests |
+| --- | :---: | :---: |
+| Singularity | 🟡 | ⬜ |
+| Wellbeing | 🟡 | ⬜ |
+| Binko | 🟡 | ⬜ |
+| StarterPack | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ |
+| Lifestyle (coming) | ⬜ | ⬜ |
+
+**Plan**: **6. Business plan** (offer, prices, costs, funding) → **7. Launch plan** (opening and first users) → **8. Financial forecast** (sales, costs, cash) → **9. Pitch deck** (slides for partners and investors)
+
+| Project | 6. Business plan | 7. Launch plan | 8. Financial forecast | 9. Pitch deck |
 | --- | :---: | :---: | :---: | :---: |
 | Singularity | 🟡 | 🟡 | ⬜ | ✅ |
 | Wellbeing | ⬜ | 🟡 | ⬜ | ⬜ |
@@ -180,7 +191,7 @@ The marks come from the blocks below, so they are not counted twice in the perce
 | Playbook | ⬜ | ⬜ | ⬜ | ⬜ |
 | Lifestyle (coming) | ⬜ | ⬜ | ⬜ | ⬜ |
 
-These documents are tracked for the big projects only. Planned formats: Notion, Office and PDF. _Updated on 1 January 2027._
+Drive is tracked for the big projects only. Planned formats of its documents: Notion, Office and PDF. _Updated on 1 January 2027._
 
 <details>
 <summary><b>What goes in each document</b></summary>
@@ -202,33 +213,33 @@ These documents are tracked for the big projects only. Planned formats: Notion, 
 <details>
 <summary><b>📚 Docs</b>: Explain the project, what is planned and what has changed.</summary>
 
-**Project**: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Linear** (backlog and changelog together) → **5. License** (what others may do with the code)
+**Project**: **1. README** (what it is) → **2. Setup** (how to run it locally) → **3. Architecture** (how the code is organised) → **4. Decisions** (why it is built this way) → **5. Linear** (backlog and changelog together) → **6. License** (what others may do with the code)
 
-| Project | 1. README | 2. Setup | 3. Architecture | 4. Linear | 5. License |
+| Project | 1. README | 2. Setup | 3. Architecture | 4. Decisions | 5. Linear | 6. License |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Binko | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ⬜ |
+| Wordy | ✅ | ✅ | ✅ | 🟡 | ✅ | 🟡 |
+| StarterPack | ✅ | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ |
+| Playbook | 🟡 | ✅ | ✅ | 🟡 | ⬜ | ✅ |
+| Medium | 100% | 100% | 67% | 8% | 58% | 17% |
+| Small | 96% | 83% | 75% | 8% | 50% | 8% |
+
+**Users and legal**: **7. User help** (answers for the people who use it) → **8. Legal notice** (who publishes and hosts it) → **9. Privacy policy** (personal data) → **10. Terms** (rules of use and sale) → **11. Cookie policy** (cookies and trackers)
+
+| Project | 7. User help | 8. Legal notice | 9. Privacy policy | 10. Terms | 11. Cookie policy |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | 🟡 | ✅ | 🟡 | ⬜ |
-| Wordy | ✅ | ✅ | ✅ | ✅ | 🟡 |
-| StarterPack | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Playbook | 🟡 | ✅ | ✅ | ⬜ | ✅ |
-| Medium | 100% | 100% | 67% | 58% | 17% |
-| Small | 96% | 83% | 75% | 50% | 8% |
-
-**Legal**: **6. Legal notice** (who publishes and hosts it) → **7. Privacy policy** (personal data) → **8. Terms** (rules of use and sale) → **9. Cookie policy** (cookies and trackers)
-
-| Project | 6. Legal notice | 7. Privacy policy | 8. Terms | 9. Cookie policy |
-| --- | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | 🟡 |
-| Singularity | 🟡 | ✅ | ✅ | ✅ |
-| Wellbeing | ⬜ | 🟡 | ✅ | ✅ |
-| Binko | ✅ | ✅ | ✅ | ➖ |
-| Wordy | ⬜ | ⬜ | ➖ | ➖ |
-| StarterPack | ➖ | ➖ | ➖ | ➖ |
-| Playbook | ⬜ | ⬜ | ➖ | ⬜ |
-| Medium | 8% | 17% | 17% | ➖ |
-| Small | 0% | ➖ | ➖ | ➖ |
+| Recursive | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Singularity | ⬜ | 🟡 | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ⬜ | 🟡 | ✅ | ✅ |
+| Binko | ✅ | ✅ | ✅ | ✅ | ➖ |
+| Wordy | ⬜ | ⬜ | ⬜ | ➖ | ➖ |
+| StarterPack | ⬜ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | ⬜ | ⬜ | ⬜ | ➖ | ⬜ |
+| Medium | 20% | 8% | 17% | 17% | ➖ |
+| Small | 13% | 0% | ➖ | ➖ | ➖ |
 
 The Linear marks count the backlog and changelog each project already has. The four legal steps are ➖ when a project doesn't need the page.
 
@@ -251,19 +262,19 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Medium | 0% | 17% | 50% | 42% | 25% |
 | Small | 0% | 32% | 45% | 40% | 10% |
 
-**Screens**: **6. Responsive** (phone to desktop) → **7. Empty states** (empty, loading and error screens) → **8. Animations** (motion and transitions) → **9. Store visuals** (icon, sharing image, store screenshots)
+**Screens**: **6. Responsive** (phone to desktop) → **7. Navigation** (menus, links and ways back) → **8. Empty states** (empty, loading and error screens) → **9. Animations** (motion and transitions) → **10. Store visuals** (icon, sharing image, store screenshots)
 
-| Project | 6. Responsive | 7. Empty states | 8. Animations | 9. Store visuals |
-| --- | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | 🟡 |
-| Binko | ✅ | ✅ | ✅ | 🟡 |
-| Wordy | ✅ | 🟡 | 🟡 | ⬜ |
-| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
-| Playbook | 🟡 | ✅ | 🟡 | ✅ |
-| Medium | 70% | 58% | 42% | 25% |
-| Small | 77% | 55% | 55% | 32% |
+| Project | 6. Responsive | 7. Navigation | 8. Empty states | 9. Animations | 10. Store visuals |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Binko | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Wordy | ✅ | ✅ | 🟡 | 🟡 | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | ✅ | ✅ | 🟡 | ✅ |
+| Medium | 70% | 75% | 58% | 42% | 25% |
+| Small | 77% | 85% | 55% | 55% | 32% |
 
 **6. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project. Playbook is designed for phone and desktop, and its tablet view is still to check.
 
@@ -339,33 +350,33 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Medium | 17% | 38% | 17% |
 | Small | 0% | 50% | 0% |
 
-**People**: **4. A11y** (accessibility) → **5. Large text** (readable when the text is twice as big) → **6. Reduced motion** (fewer animations for people who ask for it)
+**People**: **4. A11y** (accessibility) → **5. Large text** (readable when the text is twice as big) → **6. Easy to tap** (buttons big enough for every finger) → **7. Reduced motion** (fewer animations for people who ask for it)
 
-| Project | 4. A11y | 5. Large text | 6. Reduced motion |
+| Project | 4. A11y | 5. Large text | 6. Easy to tap | 7. Reduced motion |
+| --- | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | ✅ |
+| Singularity | ✅ | 🟡 | 🟡 | ✅ |
+| Wellbeing | ✅ | 🟡 | 🟡 | ✅ |
+| Binko | ⬜ | 🟡 | 🟡 | ⬜ |
+| Wordy | 🟡 | 🟡 | 🟡 | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | ⬜ | 🟡 | ✅ |
+| Medium | 25% | 25% | 50% | 13% |
+| Small | 33% | 27% | 59% | 20% |
+
+**Devices**: **8. Compatibility** (earlier versions of phones, computers and browsers) → **9. Orientation** (phone held upright or on its side) → **10. Low connection** (usable on a slow network)
+
+| Project | 8. Compatibility | 9. Orientation | 10. Low connection |
 | --- | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ |
-| Singularity | ✅ | 🟡 | ✅ |
-| Wellbeing | ✅ | 🟡 | ✅ |
-| Binko | ⬜ | 🟡 | ⬜ |
-| Wordy | 🟡 | 🟡 | ⬜ |
+| Recursive | 🟡 | ✅ | ⬜ |
+| Singularity | 🟡 | ✅ | 🟡 |
+| Wellbeing | 🟡 | 🟡 | 🟡 |
+| Binko | 🟡 | ⬜ | ⬜ |
+| Wordy | ⬜ | 🟡 | ✅ |
 | StarterPack | ⬜ | ⬜ | ⬜ |
-| Playbook | 🟡 | ⬜ | ✅ |
-| Medium | 25% | 25% | 13% |
-| Small | 33% | 27% | 20% |
-
-**Devices**: **7. Compatibility** (earlier versions of phones, computers and browsers) → **8. Low connection** (usable on a slow network)
-
-| Project | 7. Compatibility | 8. Low connection |
-| --- | :---: | :---: |
-| Recursive | 🟡 | ⬜ |
-| Singularity | 🟡 | 🟡 |
-| Wellbeing | 🟡 | 🟡 |
-| Binko | 🟡 | ⬜ |
-| Wordy | ⬜ | ✅ |
-| StarterPack | ⬜ | ⬜ |
-| Playbook | ⬜ | ⬜ |
-| Medium | 10% | 50% |
-| Small | 17% | 54% |
+| Playbook | ⬜ | ⬜ | ⬜ |
+| Medium | 10% | 80% | 50% |
+| Small | 17% | 59% | 54% |
 
 </details>
 
@@ -400,19 +411,19 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Medium | 100% | 100% | 0% | 8% |
 | Small | 83% | 67% | 17% | 0% |
 
-**Upkeep**: **9. Security** (secrets, dependencies and access checked) → **10. Updates** (packages kept recent)
+**Upkeep**: **9. Clean install** (starts from nothing, with the same versions) → **10. Security** (secrets, dependencies and access checked) → **11. Updates** (packages kept recent)
 
-| Project | 9. Security | 10. Updates |
-| --- | :---: | :---: |
-| Recursive | 🟡 | 🟡 |
-| Singularity | 🟡 | 🟡 |
-| Wellbeing | 🟡 | 🟡 |
-| Binko | 🟡 | 🟡 |
-| Wordy | 🟡 | 🟡 |
-| StarterPack | ⬜ | ⬜ |
-| Playbook | 🟡 | 🟡 |
-| Medium | 17% | 38% |
-| Small | 46% | 61% |
+| Project | 9. Clean install | 10. Security | 11. Updates |
+| --- | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | 🟡 |
+| Singularity | ✅ | 🟡 | 🟡 |
+| Wellbeing | ✅ | 🟡 | 🟡 |
+| Binko | 🟡 | 🟡 | 🟡 |
+| Wordy | ✅ | 🟡 | 🟡 |
+| StarterPack | ⬜ | ⬜ | ⬜ |
+| Playbook | ✅ | 🟡 | 🟡 |
+| Medium | 92% | 17% | 38% |
+| Small | 100% | 46% | 61% |
 
 **3. Scheduled, sync by sync.** What runs by itself in each project, checked in the code on 1 January 2027. The others have nothing to keep in sync yet.
 
@@ -437,23 +448,23 @@ The Linear marks count the backlog and changelog each project already has. The f
 <details>
 <summary><b>✨ Differentiate</b>: Go further than a project that simply works.</summary>
 
-**Extras**: **1. AI features** (AI that helps the user) → **2. Offline** (the main part works without a connection) → **3. Shortcuts** (keyboard or home screen shortcuts)
+**Extras**: **1. AI features** (AI that helps the user) → **2. Offline** (the main part works without a connection) → **3. Shortcuts** (keyboard or home screen shortcuts) → **4. Undo** (take back a mistake)
 
-| Project | 1. AI features | 2. Offline | 3. Shortcuts |
-| --- | :---: | :---: | :---: |
-| Recursive | ✅ | 🟡 | ⬜ |
-| Singularity | 🟡 | ⬜ | ⬜ |
-| Wellbeing | ✅ | ⬜ | 🟡 |
-| Binko | 🟡 | 🟡 | ⬜ |
-| Wordy | ⬜ | ✅ | ⬜ |
-| StarterPack | ⬜ | ⬜ | ⬜ |
-| Playbook | ⬜ | ⬜ | ⬜ |
-| Medium | 17% | 0% | 10% |
-| Small | 0% | 29% | 17% |
+| Project | 1. AI features | 2. Offline | 3. Shortcuts | 4. Undo |
+| --- | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | ⬜ | 🟡 |
+| Singularity | 🟡 | ⬜ | ⬜ | 🟡 |
+| Wellbeing | ✅ | ⬜ | 🟡 | 🟡 |
+| Binko | 🟡 | 🟡 | ⬜ | 🟡 |
+| Wordy | ⬜ | ✅ | ⬜ | ⬜ |
+| StarterPack | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ | ⬜ | 🟡 |
+| Medium | 17% | 0% | 10% | 20% |
+| Small | 0% | 29% | 17% | 10% |
 
-**Speed**: **4. Refactoring** (clean-up passes on the code) → **5. Performance** (loads fast, even on a phone) → **6. Lite version** (a lighter mode for slow phones and networks)
+**Speed**: **5. Refactoring** (clean-up passes on the code) → **6. Performance** (loads fast, even on a phone) → **7. Lite version** (a lighter mode for slow phones and networks)
 
-| Project | 4. Refactoring | 5. Performance | 6. Lite version |
+| Project | 5. Refactoring | 6. Performance | 7. Lite version |
 | --- | :---: | :---: | :---: |
 | Recursive | ✅ | ⬜ | ⬜ |
 | Singularity | ✅ | ⬜ | 🟡 |
@@ -465,42 +476,42 @@ The Linear marks count the backlog and changelog each project already has. The f
 | Medium | 50% | 42% | 0% |
 | Small | 54% | 50% | 0% |
 
-**Audience**: **7. SEO** (title, description and other search basics) → **8. Newsletter** (news by email for those who want it)
+**Audience**: **8. SEO** (title, description and other search basics) → **9. Sharing** (show a page or a result to a friend) → **10. Newsletter** (news by email for those who want it)
 
-| Project | 7. SEO | 8. Newsletter |
-| --- | :---: | :---: |
-| Recursive | ✅ | 🟡 |
-| Singularity | ✅ | ⬜ |
-| Wellbeing | ✅ | ⬜ |
-| Binko | ➖ | ⬜ |
-| Wordy | 🟡 | ⬜ |
-| StarterPack | ➖ | ⬜ |
-| Playbook | 🟡 | ⬜ |
-| Medium | 60% | 0% |
-| Small | 50% | ➖ |
+| Project | 8. SEO | 9. Sharing | 10. Newsletter |
+| --- | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | 🟡 |
+| Singularity | ✅ | ⬜ | ⬜ |
+| Wellbeing | ✅ | 🟡 | ⬜ |
+| Binko | ➖ | ⬜ | ⬜ |
+| Wordy | 🟡 | ⬜ | ⬜ |
+| StarterPack | ➖ | ⬜ | ⬜ |
+| Playbook | 🟡 | ⬜ | ⬜ |
+| Medium | 60% | 0% | 0% |
+| Small | 50% | 0% | ➖ |
 
 </details>
 
 <details>
 <summary><b>🗄️ Database</b>: Model, change and protect the data.</summary>
 
-**Structure**: **1. Schema** (data model) → **2. Migrations** (versioned changes) → **3. Database rules** (roles, RLS, auth checks) → **4. Seeds** (demo or starter data)
+**Structure**: **1. Schema** (data model) → **2. Migrations** (versioned changes) → **3. Database rules** (roles, RLS, auth checks) → **4. Fast queries** (no slow search, even with a lot of data) → **5. Seeds** (demo or starter data)
 
-| Project | 1. Schema | 2. Migrations | 3. Database rules | 4. Seeds |
-| --- | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | ✅ | ✅ | 🟡 |
-| Wordy | 🟡 | ➖ | ➖ | 🟡 |
-| StarterPack | ➖ | ➖ | ➖ | ➖ |
-| Playbook | ✅ | ✅ | ✅ | ⬜ |
-| Medium | 75% | 17% | 50% | 58% |
-| Small | ➖ | ➖ | ➖ | ➖ |
+| Project | 1. Schema | 2. Migrations | 3. Database rules | 4. Fast queries | 5. Seeds |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ |
+| Singularity | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| Binko | ✅ | ✅ | ✅ | 🟡 | 🟡 |
+| Wordy | 🟡 | ➖ | ➖ | 🟡 | 🟡 |
+| StarterPack | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | ✅ | ✅ | ✅ | 🟡 | ⬜ |
+| Medium | 75% | 17% | 50% | 25% | 58% |
+| Small | ➖ | ➖ | ➖ | ➖ | ➖ |
 
-**Live data**: **5. Hosted** (managed database online) → **6. Populate** (filled with real content) → **7. Backups** (saved, and a restore tried) → **8. Export & delete** (users can take or erase their data)
+**Live data**: **6. Hosted** (managed database online) → **7. Populate** (filled with real content) → **8. Backups** (saved, and a restore tried) → **9. Export & delete** (users can take or erase their data)
 
-| Project | 5. Hosted | 6. Populate | 7. Backups | 8. Export & delete |
+| Project | 6. Hosted | 7. Populate | 8. Backups | 9. Export & delete |
 | --- | :---: | :---: | :---: | :---: |
 | Recursive | ✅ | ⬜ | 🟡 | 🟡 |
 | Singularity | ⬜ | ⬜ | ⬜ | ➖ |
@@ -517,23 +528,23 @@ The Linear marks count the backlog and changelog each project already has. The f
 <details>
 <summary><b>🚀 Deploy</b>: Ship it and keep it running.</summary>
 
-**Release**: **1. Build** (production build) → **2. CI** (tests run on every push) → **3. Hosting** (live online) → **4. Domain** (custom domain) → **5. Stores** (App Store / Play Store)
+**Release**: **1. Build** (production build) → **2. CI** (tests run on every push) → **3. Hosting** (live online) → **4. Spending limit** (no surprise on the bill) → **5. Domain** (custom domain) → **6. Stores** (App Store / Play Store)
 
-| Project | 1. Build | 2. CI | 3. Hosting | 4. Domain | 5. Stores |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ❌ | ✅ | ✅ | 🟡 |
-| Singularity | ✅ | ❌ | ✅ | ✅ | ➖ |
-| Wellbeing | ✅ | ❌ | ✅ | ✅ | 🟡 |
-| Binko | ✅ | ❌ | ➖ | ➖ | 🟡 |
-| Wordy | ✅ | ⬜ | ✅ | ⬜ | 🟡 |
-| StarterPack | ⬜ | ⬜ | ➖ | ➖ | ➖ |
-| Playbook | ✅ | ⬜ | 🟡 | ⬜ | ⬜ |
-| Medium | 100% | 50% | 100% | 17% | 0% |
-| Small | 100% | 67% | 92% | 0% | 0% |
+| Project | 1. Build | 2. CI | 3. Hosting | 4. Spending limit | 5. Domain | 6. Stores |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ❌ | ✅ | ⬜ | ✅ | 🟡 |
+| Singularity | ✅ | ❌ | ✅ | ⬜ | ✅ | ➖ |
+| Wellbeing | ✅ | ❌ | ✅ | ⬜ | ✅ | 🟡 |
+| Binko | ✅ | ❌ | ➖ | ⬜ | ➖ | 🟡 |
+| Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
+| StarterPack | ⬜ | ⬜ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | ✅ | ⬜ | 🟡 | ➖ | ⬜ | ⬜ |
+| Medium | 100% | 50% | 100% | 0% | 17% | 0% |
+| Small | 100% | 67% | 92% | ➖ | 0% | 0% |
 
-**Operations**: **6. Monitoring** (errors and alerts) → **7. Status** (an alert when the site is down) → **8. Rollback** (back to the previous version in minutes) → **9. Maintenance** (a clear page during planned work) → **10. Feedback** (users can write from inside the project)
+**Operations**: **7. Monitoring** (errors and alerts) → **8. Status** (an alert when the site is down) → **9. Rollback** (back to the previous version in minutes) → **10. Maintenance** (a clear page during planned work) → **11. Feedback** (users can write from inside the project)
 
-| Project | 6. Monitoring | 7. Status | 8. Rollback | 9. Maintenance | 10. Feedback |
+| Project | 7. Monitoring | 8. Status | 9. Rollback | 10. Maintenance | 11. Feedback |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | Recursive | 🟡 | 🟡 | 🟡 | 🟡 | ✅ |
 | Singularity | 🟡 | 🟡 | 🟡 | ⬜ | ✅ |

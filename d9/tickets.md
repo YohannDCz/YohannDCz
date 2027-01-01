@@ -1,6 +1,6 @@
 # D9 tickets
 
-The 264 tickets of [the D9 system](README.md), block by block. Copy this page, or one block of it, into a GitHub issue: the boxes can be clicked there. Delete the tickets that don't apply to the project.
+The 309 tickets of [the D9 system](README.md), block by block. Copy this page, or one block of it, into an issue, on GitHub or in Linear: the boxes can be clicked there. Delete the tickets that don't apply to the project.
 
 ## 🧭 Drive
 
@@ -28,9 +28,25 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Review the security, the tests and the speed
 - [ ] List what to fix, in order
 
+### Validate
+
+**4. Name check**
+
+- [ ] Search the name on the web and in the stores
+- [ ] Search the trademark registers of the countries targeted
+- [ ] Reserve the domain and the main accounts
+- [ ] Write down what was found
+
+**5. User tests**
+
+- [ ] Choose five people who look like the future users
+- [ ] Watch them try it without helping
+- [ ] Write down what they said and where they got stuck
+- [ ] Change what blocked them
+
 ### Plan
 
-**4. Business plan**
+**6. Business plan**
 
 - [ ] Describe the problem and the offer
 - [ ] Set the prices
@@ -38,21 +54,21 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Describe the team and the funding
 - [ ] Write the next steps
 
-**5. Launch plan**
+**7. Launch plan**
 
 - [ ] Set a date
 - [ ] Choose the channel for the first users
 - [ ] Write the messages
 - [ ] Set a budget
 
-**6. Financial forecast**
+**8. Financial forecast**
 
 - [ ] Forecast three years of sales and costs
 - [ ] Follow the cash month by month for the first year
 - [ ] Find the break-even point
 - [ ] Make a careful case and a hopeful case
 
-**7. Pitch deck**
+**9. Pitch deck**
 
 - [ ] Tell the problem, the solution and the market
 - [ ] Show the product
@@ -75,36 +91,50 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] List the tools and versions needed
 - [ ] List every setting in an example file, without secrets
 - [ ] Give the commands to start it
-- [ ] Try the steps on a clean copy
+- [ ] Have someone else follow them
 
 **3. Architecture**
 
 - [ ] Describe the folders and the main parts
 - [ ] Show how they talk to each other
-- [ ] Explain the important choices
+- [ ] Say where to add something new
 
-**4. Linear**
+**4. Decisions**
+
+- [ ] List the choices that would be hard to change
+- [ ] Write why each one was made
+- [ ] Write what was refused, and why
+- [ ] Add a line for each new choice
+
+**5. Linear**
 
 - [ ] Write the backlog, sorted by priority
 - [ ] Write the changelog
 - [ ] Bring both up to date after each release
 
-**5. License**
+**6. License**
 
 - [ ] Choose the licence
 - [ ] Add the licence file
 - [ ] Check the licences of the packages and pictures used
 
-### Legal
+### Users and legal
 
-**6. Legal notice**
+**7. User help**
+
+- [ ] List the questions people ask most
+- [ ] Answer each one in a few lines
+- [ ] Link the answers from the screens where people get stuck
+- [ ] Update them when a screen changes
+
+**8. Legal notice**
 
 - [ ] Name the publisher, with contact details
 - [ ] Name the host, with contact details
 - [ ] Add the registration number, when there is one
 - [ ] Link the page from every page
 
-**7. Privacy policy**
+**9. Privacy policy**
 
 - [ ] List the personal data collected
 - [ ] Say why, for how long and who receives it
@@ -112,14 +142,14 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Compare the text with what the code really does
 - [ ] Link the page from every page
 
-**8. Terms**
+**10. Terms**
 
 - [ ] Write the rules for using the project
 - [ ] Cover accounts and how to close them
 - [ ] Cover payments, cancelling and refunds, if there are any
 - [ ] Show the date of the last change
 
-**9. Cookie policy**
+**11. Cookie policy**
 
 - [ ] List each cookie and tracker, with its purpose
 - [ ] Ask before using the optional ones
@@ -173,21 +203,28 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Check them on a desktop
 - [ ] Make sure nothing scrolls sideways
 
-**7. Empty states**
+**7. Navigation**
+
+- [ ] Put the main places in one menu
+- [ ] Show which page is open
+- [ ] Give every screen a way back
+- [ ] Reach any page in three taps or less
+
+**8. Empty states**
 
 - [ ] Design the empty screens, with what to do next
 - [ ] Design the loading screens
 - [ ] Design the error screens, with a way out
 - [ ] Add a page for addresses that don't exist
 
-**8. Animations**
+**9. Animations**
 
 - [ ] Animate the main actions
 - [ ] Animate the changes of page
 - [ ] Keep them short and smooth
 - [ ] Use the same timing everywhere
 
-**9. Store visuals**
+**10. Store visuals**
 
 - [ ] Make the icon in every size
 - [ ] Make the sharing image
@@ -233,7 +270,14 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Check the main pages with text twice as big
 - [ ] Fix what overflows or is cut
 
-**6. Reduced motion**
+**6. Easy to tap**
+
+- [ ] Measure the buttons and links on a phone
+- [ ] Make them at least 44 pixels
+- [ ] Leave space between two of them
+- [ ] Put the main actions within reach of the thumb
+
+**7. Reduced motion**
 
 - [ ] Read the setting of the device
 - [ ] Remove or shorten the animations when it is on
@@ -241,14 +285,20 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 
 ### Devices
 
-**7. Compatibility**
+**8. Compatibility**
 
 - [ ] Write the oldest versions of iOS, Android, macOS and Windows supported
 - [ ] Write the oldest browsers supported
 - [ ] Test the main journey on each of them
 - [ ] Show a clear message on versions that are too old
 
-**8. Low connection**
+**9. Orientation**
+
+- [ ] Check the main pages with the phone on its side
+- [ ] Keep what was typed when it turns
+- [ ] Don't lock one direction without a reason
+
+**10. Low connection**
 
 - [ ] Measure the main pages on a simulated slow 4G
 - [ ] Show the main content in about 2.5 seconds
@@ -315,7 +365,14 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 
 ### Upkeep
 
-**9. Security**
+**9. Clean install**
+
+- [ ] Lock the versions of the tools and the packages
+- [ ] Install everything with one command
+- [ ] Build it from an empty folder
+- [ ] Repeat it on another computer
+
+**10. Security**
 
 - [ ] Check that no secret is in the code or its history
 - [ ] Scan the packages and fix the serious problems
@@ -323,7 +380,7 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Limit repeated attempts
 - [ ] Write how to report a problem
 
-**10. Updates**
+**11. Updates**
 
 - [ ] List the packages that are late
 - [ ] Update them one group at a time
@@ -356,23 +413,30 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Show the list of shortcuts
 - [ ] Check that none clashes with the system
 
+**4. Undo**
+
+- [ ] List the actions that lose something
+- [ ] Ask before the ones that can't be taken back
+- [ ] Offer Undo after the others
+- [ ] Keep what was deleted for a while
+
 ### Speed
 
-**4. Refactoring**
+**5. Refactoring**
 
 - [ ] Remove the code that is no longer used
 - [ ] Merge what is written twice
 - [ ] Split the files that are too long
 - [ ] Check that the tests still pass
 
-**5. Performance**
+**6. Performance**
 
 - [ ] Measure the main pages with Lighthouse on mobile
 - [ ] Reach 90 or more
 - [ ] Make the pictures and fonts lighter
 - [ ] Measure again after each release
 
-**6. Lite version**
+**7. Lite version**
 
 - [ ] Choose what the lighter version leaves out
 - [ ] Start it by itself on slow phones and networks
@@ -380,14 +444,21 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 
 ### Audience
 
-**7. SEO**
+**8. SEO**
 
 - [ ] Write a title and a description for each public page
 - [ ] Add the sitemap
 - [ ] Add the sharing image
 - [ ] Check that search engines can read the pages
 
-**8. Newsletter**
+**9. Sharing**
+
+- [ ] Choose what is worth sharing
+- [ ] Add a share button that opens the one of the device
+- [ ] Open the shared link on the right page
+- [ ] Check it without being signed in
+
+**10. Newsletter**
 
 - [ ] Let people subscribe, with a confirmation
 - [ ] Put an unsubscribe link in each email
@@ -403,7 +474,6 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] List the data to keep
 - [ ] Define the tables and their relations in the code
 - [ ] Set the required fields and the limits
-- [ ] Add indexes for the frequent searches
 
 **2. Migrations**
 
@@ -417,7 +487,14 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Check it on the server
 - [ ] Test that another user is refused
 
-**4. Seeds**
+**4. Fast queries**
+
+- [ ] List the frequent searches
+- [ ] Add the indexes they need
+- [ ] Fill a test database with a lot of data
+- [ ] Measure them and fix the slow ones
+
+**5. Seeds**
 
 - [ ] Write realistic demo data
 - [ ] Fill an empty database with one command
@@ -426,27 +503,27 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 
 ### Live data
 
-**5. Hosted**
+**6. Hosted**
 
 - [ ] Create the online database
 - [ ] Connect the live project to it
 - [ ] Keep a separate one for tests
 - [ ] Choose a region close to the users
 
-**6. Populate**
+**7. Populate**
 
 - [ ] Import the real content
 - [ ] Check it on the live pages
 - [ ] Remove the demo data
 
-**7. Backups**
+**8. Backups**
 
 - [ ] Turn on automatic copies
 - [ ] Keep them long enough
 - [ ] Restore one for real
 - [ ] Write the steps to follow
 
-**8. Export & delete**
+**9. Export & delete**
 
 - [ ] Let users download their data
 - [ ] Let users delete their account from the app
@@ -475,14 +552,20 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 - [ ] Serve it over HTTPS
 - [ ] Get a preview for each change
 
-**4. Domain**
+**4. Spending limit**
+
+- [ ] List the services and what each costs per month
+- [ ] Set a limit and an alert on each
+- [ ] Look at the bill each month
+
+**5. Domain**
 
 - [ ] Buy the domain
 - [ ] Connect it to the project
 - [ ] Redirect the other addresses
 - [ ] Turn on automatic renewal
 
-**5. Stores**
+**6. Stores**
 
 - [ ] Create the store pages
 - [ ] Fill in the privacy answers
@@ -492,35 +575,35 @@ The 264 tickets of [the D9 system](README.md), block by block. Copy this page, o
 
 ### Operations
 
-**6. Monitoring**
+**7. Monitoring**
 
 - [ ] Collect the errors of the live project
 - [ ] Send an alert for the serious ones
 - [ ] Leave personal data out
 - [ ] Cause an error to test it
 
-**7. Status**
+**8. Status**
 
 - [ ] Add a health address that also checks the database
 - [ ] Check it every few minutes
 - [ ] Send an alert when it stops answering
 - [ ] Try it once
 
-**8. Rollback**
+**9. Rollback**
 
 - [ ] Write the steps
 - [ ] Go back to a previous version for real
 - [ ] Check that the database still fits
 - [ ] Do it in a few minutes
 
-**9. Maintenance**
+**10. Maintenance**
 
 - [ ] Write the maintenance page
 - [ ] Switch it on and off in minutes
 - [ ] Say when the project will be back
 - [ ] Try it once
 
-**10. Feedback**
+**11. Feedback**
 
 - [ ] Add a way to write from inside the project
 - [ ] Make sure the message reaches someone
