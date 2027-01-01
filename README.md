@@ -105,15 +105,15 @@ Where each project stands across the eight phases of its life: **Drive → Docs 
 
 | Project | Overall | 🧭 Drive | 📚 Docs | 🎨 Design | 🌍 Diversity | 🛠️ Develop | ✨ Differentiate | 🗄️ Database | 🚀 Deploy |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Recursive](https://recursive.gold) | **77%** | ➖ | 89% | 93% | 67% | 75% | 58% | 75% | 75% |
-| [Singularity](https://singularity.blue) | **77%** | 43% | 94% | 100% | 75% | 100% | 50% | 67% | 80% |
-| [Wellbeing](https://www.wellbeing.pink) | **76%** | 21% | 83% | 93% | 83% | 94% | 50% | 100% | 83% |
-| Binko | **59%** | 7% | 75% | 64% | 42% | 88% | 50% | 83% | 50% |
-| [Wordy](https://wordy-mu-ten.vercel.app) | **46%** | ➖ | 64% | 64% | 40% | 21% | 33% | 67% | 42% |
-| [Electron](https://github.com/YohannDCz/electron-cli) | **5%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
-| Playbook | **40%** | ➖ | 44% | 64% | 33% | 38% | 8% | 67% | 25% |
-| **Medium** | **44%** | ➖ | 50% | 43% | 27% | 55% | 27% | 50% | 50% |
-| **Small** | **42%** | ➖ | 53% | 45% | 23% | 48% | 30% | ➖ | 47% |
+| [Recursive](https://recursive.gold) | **71%** | ➖ | 89% | 89% | 63% | 70% | 44% | 69% | 70% |
+| [Singularity](https://singularity.blue) | **69%** | 43% | 94% | 89% | 63% | 89% | 38% | 57% | 67% |
+| [Wellbeing](https://www.wellbeing.pink) | **69%** | 21% | 83% | 78% | 75% | 85% | 44% | 88% | 65% |
+| Binko | **54%** | 7% | 75% | 61% | 44% | 80% | 36% | 75% | 38% |
+| [Wordy](https://wordy-mu-ten.vercel.app) | **41%** | ➖ | 64% | 50% | 43% | 28% | 25% | 67% | 30% |
+| [Electron](https://github.com/YohannDCz/electron-cli) | **4%** | 7% | 30% | 0% | 0% | 0% | 0% | ➖ | 0% |
+| Playbook | **37%** | ➖ | 44% | 61% | 25% | 40% | 6% | 64% | 20% |
+| **Medium** | **39%** | ➖ | 50% | 36% | 29% | 49% | 24% | 41% | 39% |
+| **Small** | **40%** | ➖ | 53% | 39% | 30% | 49% | 28% | ➖ | 42% |
 
 **Medium** and **Small** are calculated: in every table, they show the average of their projects.
 
@@ -197,21 +197,21 @@ The Linear marks count the backlog and changelog each project already has. The f
 <details>
 <summary><b>🎨 Design</b>: Decide how it looks and feels, before and while it is built.</summary>
 
-Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours, type, spacing) → **3. UI kit** (reusable components) → **4. Design system** (tokens, components and rules in one documented place) → **5. Responsive** (phone to desktop) → **6. Theming** (light and dark modes) → **7. Animations** (motion and transitions)
+Steps, in order: **1. User flow** (path from the first screen to the goal) → **2. Mockups** (Figma or wireframes) → **3. Tokens** (colours, type, spacing) → **4. Design system** (tokens, components and rules in one documented place) → **5. Empty states** (empty, loading and error screens) → **6. Responsive** (phone to desktop) → **7. Theming** (light and dark modes) → **8. Animations** (motion and transitions) → **9. Store visuals** (icon, sharing image, store screenshots)
 
-| Project | 1. Mockups | 2. Tokens | 3. UI kit | 4. Design system | 5. Responsive | 6. Theming | 7. Animations |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ |
-| Binko | ⬜ | ✅ | 🟡 | 🟡 | ✅ | 🟡 | ✅ |
-| Wordy | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 |
-| Electron | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Playbook | ⬜ | ✅ | ✅ | 🟡 | 🟡 | ✅ | 🟡 |
-| Medium | 17% | 50% | 58% | 25% | 70% | 42% | 42% |
-| Small | 32% | 45% | 55% | 10% | 77% | 40% | 55% |
+| Project | 1. User flow | 2. Mockups | 3. Tokens | 4. Design system | 5. Empty states | 6. Responsive | 7. Theming | 8. Animations | 9. Store visuals |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | 🟡 | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Singularity | ⬜ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wellbeing | ⬜ | ✅ | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 |
+| Binko | ⬜ | ⬜ | ✅ | 🟡 | ✅ | ✅ | 🟡 | ✅ | 🟡 |
+| Wordy | ⬜ | ⬜ | ✅ | ✅ | 🟡 | ✅ | 🟡 | 🟡 | ⬜ |
+| Electron | ➖ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | ✅ |
+| Medium | 0% | 17% | 50% | 25% | 58% | 70% | 42% | 42% | 25% |
+| Small | 0% | 32% | 45% | 10% | 55% | 77% | 40% | 55% | 32% |
 
-**5. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
+**6. Responsive, screen by screen.** Checked on the main pages of each project, on 31 December 2026. The Responsive step above covers the whole project.
 
 | Project | 📱 Phone | 📲 Tablet | 🖥️ Desktop |
 | --- | :---: | :---: | :---: |
@@ -270,38 +270,38 @@ Steps, in order: **1. Mockups** (Figma or wireframes) → **2. Tokens** (colours
 <details>
 <summary><b>🌍 Diversity</b>: Open the project to everyone, whatever their abilities or language.</summary>
 
-Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages) → **3. RTL** (right-to-left languages, such as Arabic) → **4. Local formats** (dates, numbers and prices written the local way) → **5. Reduced motion** (fewer animations for people who ask for it) → **6. Low connection** (usable on a slow network)
+Steps, in order: **1. A11y** (accessibility) → **2. i18n** (several languages) → **3. RTL** (right-to-left languages, such as Arabic) → **4. Local formats** (dates, numbers and prices written the local way) → **5. Large text** (readable when the text is twice as big) → **6. Reduced motion** (fewer animations for people who ask for it) → **7. Old devices** (smooth on a slow or older phone) → **8. Low connection** (usable on a slow network)
 
-| Project | 1. A11y | 2. i18n | 3. RTL | 4. Local formats | 5. Reduced motion | 6. Low connection |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ⬜ |
-| Singularity | ✅ | ✅ | 🟡 | 🟡 | ✅ | 🟡 |
-| Wellbeing | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
-| Binko | ⬜ | ✅ | ✅ | 🟡 | ⬜ | ⬜ |
-| Wordy | 🟡 | 🟡 | ⬜ | ➖ | ⬜ | ✅ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Playbook | 🟡 | ⬜ | ⬜ | 🟡 | ✅ | ⬜ |
-| Medium | 25% | 17% | 17% | 38% | 13% | 50% |
-| Small | 33% | 0% | 0% | 50% | 20% | 54% |
+| Project | 1. A11y | 2. i18n | 3. RTL | 4. Local formats | 5. Large text | 6. Reduced motion | 7. Old devices | 8. Low connection |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
+| Singularity | ✅ | ✅ | 🟡 | 🟡 | 🟡 | ✅ | ⬜ | 🟡 |
+| Wellbeing | ✅ | ✅ | 🟡 | ✅ | 🟡 | ✅ | 🟡 | 🟡 |
+| Binko | ⬜ | ✅ | ✅ | 🟡 | 🟡 | ⬜ | 🟡 | ⬜ |
+| Wordy | 🟡 | 🟡 | ⬜ | ➖ | 🟡 | ⬜ | 🟡 | ✅ |
+| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | ⬜ | ⬜ | 🟡 | ⬜ | ✅ | ⬜ | ⬜ |
+| Medium | 25% | 17% | 17% | 38% | 25% | 13% | 50% | 50% |
+| Small | 33% | 0% | 0% | 50% | 27% | 20% | 67% | 54% |
 
 </details>
 
 <details>
 <summary><b>🛠️ Develop</b>: Write the code, then make it reliable.</summary>
 
-Steps, in order: **1. Features** (everything planned is built) → **2. Scheduled** (syncs and jobs that run by themselves) → **3. Lint & types** (linter, formatter, type checks) → **4. Debug** (logging, error handling, debug tools) → **5. Unit** (unit tests) → **6. Integration** (tests across modules, API or database) → **7. E2E** (end-to-end tests in a browser or device) → **8. Coverage** (coverage threshold)
+Steps, in order: **1. Features** (everything planned is built) → **2. Scheduled** (syncs and jobs that run by themselves) → **3. Lint & types** (linter, formatter, type checks) → **4. Debug** (logging, error handling, debug tools) → **5. Unit** (unit tests) → **6. Integration** (tests across modules, API or database) → **7. E2E** (end-to-end tests in a browser or device) → **8. Coverage** (coverage threshold) → **9. Security** (secrets, dependencies and access checked) → **10. Updates** (packages kept recent)
 
-| Project | 1. Features | 2. Scheduled | 3. Lint & types | 4. Debug | 5. Unit | 6. Integration | 7. E2E | 8. Coverage |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
-| Singularity | ✅ | ➖ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Wellbeing | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Wordy | ✅ | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Playbook | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
-| Medium | 92% | 100% | 75% | 0% | 100% | 100% | 0% | 8% |
-| Small | 100% | ➖ | 67% | 0% | 83% | 67% | 17% | 0% |
+| Project | 1. Features | 2. Scheduled | 3. Lint & types | 4. Debug | 5. Unit | 6. Integration | 7. E2E | 8. Coverage | 9. Security | 10. Updates |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | 🟡 | ⬜ | 🟡 | 🟡 |
+| Singularity | ✅ | ➖ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 |
+| Wellbeing | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 |
+| Binko | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ | ✅ | 🟡 | 🟡 |
+| Wordy | ✅ | ➖ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
+| Electron | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | 🟡 | 🟡 | ✅ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | 🟡 | 🟡 |
+| Medium | 92% | 100% | 75% | 0% | 100% | 100% | 0% | 8% | 17% | 38% |
+| Small | 100% | ➖ | 67% | 0% | 83% | 67% | 17% | 0% | 46% | 61% |
 
 **2. Scheduled, sync by sync.** What runs by itself in each project, checked in the code on 1 January 2027. The others have nothing to keep in sync yet.
 
@@ -326,57 +326,57 @@ Steps, in order: **1. Features** (everything planned is built) → **2. Schedule
 <details>
 <summary><b>✨ Differentiate</b>: Go further than a project that simply works.</summary>
 
-Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refactoring** (clean-up passes on the code) → **3. SEO** (title, description and other search basics) → **4. AI features** (AI that helps the user) → **5. Offline** (the main part works without a connection) → **6. Lite version** (a lighter mode for slow phones and networks)
+Steps, in order: **1. Performance** (loads fast, even on a phone) → **2. Refactoring** (clean-up passes on the code) → **3. SEO** (title, description and other search basics) → **4. AI features** (AI that helps the user) → **5. Offline** (the main part works without a connection) → **6. Lite version** (a lighter mode for slow phones and networks) → **7. Shortcuts** (keyboard or home screen shortcuts) → **8. Newsletter** (news by email for those who want it)
 
-| Project | 1. Performance | 2. Refactoring | 3. SEO | 4. AI features | 5. Offline | 6. Lite version |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ⬜ | ✅ | ✅ | ✅ | 🟡 | ⬜ |
-| Singularity | ⬜ | ✅ | ✅ | 🟡 | ⬜ | 🟡 |
-| Wellbeing | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ |
-| Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ |
-| Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ |
-| Electron | ⬜ | ⬜ | ➖ | ⬜ | ⬜ | ⬜ |
-| Playbook | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| Medium | 42% | 50% | 60% | 17% | 0% | 0% |
-| Small | 50% | 54% | 50% | 0% | 29% | 0% |
+| Project | 1. Performance | 2. Refactoring | 3. SEO | 4. AI features | 5. Offline | 6. Lite version | 7. Shortcuts | 8. Newsletter |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ⬜ | ✅ | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Singularity | ⬜ | ✅ | ✅ | 🟡 | ⬜ | 🟡 | ⬜ | ⬜ |
+| Wellbeing | 🟡 | 🟡 | ✅ | ✅ | ⬜ | ⬜ | 🟡 | ⬜ |
+| Binko | 🟡 | ✅ | ➖ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Wordy | 🟡 | ⬜ | 🟡 | ⬜ | ✅ | ⬜ | ⬜ | ⬜ |
+| Electron | ⬜ | ⬜ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Medium | 42% | 50% | 60% | 17% | 0% | 0% | 10% | 0% |
+| Small | 50% | 54% | 50% | 0% | 29% | 0% | 17% | ➖ |
 
 </details>
 
 <details>
 <summary><b>🗄️ Database</b>: Model, change and protect the data.</summary>
 
-Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned changes) → **3. Seeds** (demo or starter data) → **4. Access rules** (roles, RLS, auth checks) → **5. Hosted** (managed database online) → **6. Populate** (filled with real content)
+Steps, in order: **1. Schema** (data model) → **2. Migrations** (versioned changes) → **3. Seeds** (demo or starter data) → **4. Database rules** (roles, RLS, auth checks) → **5. Hosted** (managed database online) → **6. Populate** (filled with real content) → **7. Backups** (saved, and a restore tried) → **8. Export & delete** (users can take or erase their data)
 
-| Project | 1. Schema | 2. Migrations | 3. Seeds | 4. Access rules | 5. Hosted | 6. Populate |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ⬜ |
-| Singularity | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ |
-| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 |
-| Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ |
-| Electron | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| Playbook | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ |
-| Medium | 75% | 17% | 58% | 50% | 50% | 50% |
-| Small | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Project | 1. Schema | 2. Migrations | 3. Seeds | 4. Database rules | 5. Hosted | 6. Populate | 7. Backups | 8. Export & delete |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ✅ | ✅ | 🟡 | ✅ | ⬜ | 🟡 | 🟡 |
+| Singularity | ✅ | ✅ | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ➖ |
+| Wellbeing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | 🟡 |
+| Binko | ✅ | ✅ | 🟡 | ✅ | ✅ | 🟡 | 🟡 | 🟡 |
+| Wordy | 🟡 | ➖ | 🟡 | ➖ | ➖ | ✅ | ➖ | ➖ |
+| Electron | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| Playbook | ✅ | ✅ | ⬜ | ✅ | ✅ | ⬜ | 🟡 | ➖ |
+| Medium | 75% | 17% | 58% | 50% | 50% | 50% | 8% | 13% |
+| Small | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 </details>
 
 <details>
 <summary><b>🚀 Deploy</b>: Ship it and keep it running.</summary>
 
-Steps, in order: **1. Build** (production build) → **2. CI** (tests run on every push) → **3. Hosting** (live online) → **4. Domain** (custom domain) → **5. Monitoring** (errors and analytics) → **6. Stores** (App Store / Play Store)
+Steps, in order: **1. Build** (production build) → **2. CI** (tests run on every push) → **3. Hosting** (live online) → **4. Domain** (custom domain) → **5. Monitoring** (errors and analytics) → **6. Stores** (App Store / Play Store) → **7. Rollback** (back to the previous version in minutes) → **8. Status** (an alert when the site is down) → **9. Feedback** (users can write from inside the project) → **10. Maintenance** (a clear page during planned work)
 
-| Project | 1. Build | 2. CI | 3. Hosting | 4. Domain | 5. Monitoring | 6. Stores |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Recursive | ✅ | ❌ | ✅ | ✅ | 🟡 | 🟡 |
-| Singularity | ✅ | ❌ | ✅ | ✅ | 🟡 | ➖ |
-| Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 |
-| Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 |
-| Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 |
-| Electron | ⬜ | ⬜ | ➖ | ➖ | ⬜ | ➖ |
-| Playbook | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
-| Medium | 100% | 50% | 100% | 17% | 0% | 0% |
-| Small | 100% | 67% | 92% | 0% | 0% | 0% |
+| Project | 1. Build | 2. CI | 3. Hosting | 4. Domain | 5. Monitoring | 6. Stores | 7. Rollback | 8. Status | 9. Feedback | 10. Maintenance |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Recursive | ✅ | ❌ | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🟡 | ✅ | 🟡 |
+| Singularity | ✅ | ❌ | ✅ | ✅ | 🟡 | ➖ | 🟡 | 🟡 | ✅ | ⬜ |
+| Wellbeing | ✅ | ❌ | ✅ | ✅ | ✅ | 🟡 | 🟡 | ⬜ | ✅ | ⬜ |
+| Binko | ✅ | ❌ | ➖ | ➖ | ⬜ | 🟡 | ⬜ | ⬜ | ✅ | ⬜ |
+| Wordy | ✅ | ⬜ | ✅ | ⬜ | ⬜ | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ |
+| Electron | ⬜ | ⬜ | ➖ | ➖ | ⬜ | ➖ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Playbook | ✅ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Medium | 100% | 50% | 100% | 17% | 0% | 0% | 50% | 0% | 40% | 0% |
+| Small | 100% | 67% | 92% | 0% | 0% | 0% | 50% | 0% | 100% | ➖ |
 
 </details>
 

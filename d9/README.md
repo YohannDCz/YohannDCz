@@ -1,6 +1,6 @@
 # The D9 system
 
-D9 is how I follow a project from the first idea to the store: **nine blocks that all start with D**. The first one, Draft, is the substance of the project. The eight others go into detail, in 55 steps.
+D9 is how I follow a project from the first idea to the store: **nine blocks that all start with D**. The first one, Draft, is the substance of the project. The eight others go into detail, in 69 steps.
 
 **Draft → Drive → Docs → Design → Diversity → Develop → Differentiate → Database → Deploy**
 
@@ -19,12 +19,12 @@ The D9 status of all my projects is on [my profile](https://github.com/YohannDCz
 | ✏️ **Draft** | What is the substance of the project? | 8 | |
 | 🧭 **Drive** | Is it worth building, and how? | 7 | Pitch deck |
 | 📚 **Docs** | Can someone else understand it? | 9 | README |
-| 🎨 **Design** | What does it look and feel like? | 7 | Design mockup |
-| 🌍 **Diversity** | Who could be left out? | 6 | i18n |
-| 🛠️ **Develop** | Does it work, and keep working? | 8 | Features |
-| ✨ **Differentiate** | Why choose this one? | 6 | Offline |
-| 🗄️ **Database** | Is the data sound and safe? | 6 | Hosted database |
-| 🚀 **Deploy** | Can people use it today? | 6 | Store deployment |
+| 🎨 **Design** | What does it look and feel like? | 9 | Design mockup |
+| 🌍 **Diversity** | Who could be left out? | 8 | i18n |
+| 🛠️ **Develop** | Does it work, and keep working? | 10 | Features |
+| ✨ **Differentiate** | Why choose this one? | 8 | Offline |
+| 🗄️ **Database** | Is the data sound and safe? | 8 | Hosted database |
+| 🚀 **Deploy** | Can people use it today? | 10 | Store deployment |
 
 Draft has no steps of its own. It takes the essential step of each of the eight other blocks, so it shows at a glance whether a project really exists.
 
@@ -39,7 +39,7 @@ Draft has no steps of its own. It takes the essential step of each of the eight 
 | ➖ | Doesn't apply | Left out |
 
 - **A block** is the average of its steps. For example, five steps marked ✅ 🟡 ✅ 🟡 ⬜ make 3 out of 5, so 60%.
-- **Overall** is the average of all the steps together, not the average of the blocks: a block with nine steps weighs more than a block with six.
+- **Overall** is the average of all the steps together, not the average of the blocks: a block with ten steps weighs more than a block with seven.
 - **Draft** has its own percentage. It is not added to Overall, because its steps are already counted in their blocks.
 - **A group of small projects** can share one row: the average of all its projects.
 
@@ -89,13 +89,15 @@ Decide how it looks and feels, before and while it is built.
 
 | Step | What it covers | Done when |
 | --- | --- | --- |
-| **1. Mockups** ✏️ | Figma or wireframes | The main screens are drawn |
-| **2. Tokens** | Colours, type, spacing | They are defined in one place and used everywhere |
-| **3. UI kit** | Reusable components | The screens share the same buttons, fields and cards |
+| **1. User flow** | The path from the first screen to the goal | It is drawn, with each screen and each choice |
+| **2. Mockups** ✏️ | Figma or wireframes | The main screens are drawn |
+| **3. Tokens** | Colours, type, spacing | They are defined in one place and used everywhere |
 | **4. Design system** | Tokens, components and rules together | It is documented in one place; pieces without documentation count as partial |
-| **5. Responsive** | Phone to desktop | The main pages are checked on every screen size it targets |
-| **6. Theming** | Light and dark modes | Both modes are readable on every page |
-| **7. Animations** | Motion and transitions | The main actions and page changes are animated |
+| **5. Empty states** | Empty, loading and error screens | Each main screen has the three; some of them count as partial |
+| **6. Responsive** | Phone to desktop | The main pages are checked on every screen size it targets |
+| **7. Theming** | Light and dark modes | Both modes are readable on every page |
+| **8. Animations** | Motion and transitions | The main actions and page changes are animated |
+| **9. Store visuals** | Icon, sharing image, store screenshots | They are ready for each place where the project is shown; the icon alone counts as partial |
 
 ### 🌍 Diversity
 
@@ -107,8 +109,10 @@ Open the project to everyone, whatever their abilities or language.
 | **2. i18n** ✏️ | Several languages | At least two languages are complete |
 | **3. RTL** | Right-to-left languages, such as Arabic | The whole layout mirrors correctly |
 | **4. Local formats** | Dates, numbers and prices | They follow the language of the visitor |
-| **5. Reduced motion** | Fewer animations for people who ask for it | Animations follow the system setting |
-| **6. Low connection** | Usable on a slow network | The main content shows in about 2.5 seconds on a simulated slow 4G, or works on the device |
+| **5. Large text** | Readable when the text is twice as big | The text follows the size set on the device, and nothing overflows or is cut |
+| **6. Reduced motion** | Fewer animations for people who ask for it | Animations follow the system setting |
+| **7. Old devices** | Smooth on a slow or older phone | On a processor slowed down six times, the page is blocked for less than 0.6 seconds; up to 2 seconds counts as partial |
+| **8. Low connection** | Usable on a slow network | The main content shows in about 2.5 seconds on a simulated slow 4G, or works on the device |
 
 ### 🛠️ Develop
 
@@ -124,6 +128,8 @@ Write the code, then make it reliable.
 | **6. Integration** | Tests across modules, API or database | The parts are tested together |
 | **7. E2E** | End-to-end tests in a browser or device | The main journey is tested like a real user |
 | **8. Coverage** | Coverage threshold | A minimum is set, and a change that goes below it is refused |
+| **9. Security** | Secrets, dependencies and access | All three are checked and no serious problem is left |
+| **10. Updates** | Packages kept recent | No package is more than one major version behind; a few late ones count as partial |
 
 ### ✨ Differentiate
 
@@ -137,6 +143,8 @@ Go further than a project that simply works.
 | **4. AI features** | AI that helps the user | One AI feature is useful in the main journey |
 | **5. Offline** ✏️ | Works without a connection | The main part still works with the network off |
 | **6. Lite version** | A lighter mode for slow phones and networks | The user can choose it, or it starts by itself |
+| **7. Shortcuts** | Keyboard or home screen shortcuts | The most frequent actions have one, and the user can find the list |
+| **8. Newsletter** | News by email for those who want it | People can subscribe and unsubscribe, and one issue has been sent |
 
 ### 🗄️ Database
 
@@ -147,9 +155,11 @@ Model, change and protect the data.
 | **1. Schema** | Data model | Tables and their relations are defined in the code |
 | **2. Migrations** | Versioned changes | Every change to the schema is a file in the repository |
 | **3. Seeds** | Demo or starter data | One command fills an empty database |
-| **4. Access rules** | Roles, RLS, auth checks | The server checks who can read and write each table |
+| **4. Database rules** | Roles, RLS, auth checks | The server checks who can read and write each table |
 | **5. Hosted** ✏️ | Managed database online | The live project uses it |
 | **6. Populate** | Real content | It holds real content, not only demo data |
+| **7. Backups** | Automatic copies of the data | A backup has really been restored once; automatic copies alone count as partial |
+| **8. Export & delete** | Users can take or erase their data | Both work from the account; only one counts as partial |
 
 ### 🚀 Deploy
 
@@ -163,6 +173,10 @@ Ship it and keep it running.
 | **4. Domain** | Custom domain | The project has its own address |
 | **5. Monitoring** | Errors and analytics | A failure in production sends an alert |
 | **6. Stores** ✏️ | App Store or Play Store | It can be installed from the store |
+| **7. Rollback** | Back to the previous version | It takes minutes and has been tried; possible but never tried counts as partial |
+| **8. Status** | Know when the site is down | An alert arrives within minutes; a health address alone counts as partial |
+| **9. Feedback** | Users can write from inside the project | The message really reaches someone |
+| **10. Maintenance** | A clear page during planned work | It can be switched on in minutes, and says when the project is back |
 
 ✏️ marks the step that is also in Draft.
 
@@ -180,12 +194,12 @@ For one project. Replace each ⬜ as the project moves forward.
 | ✏️ Draft | ⬜ Pitch deck · ⬜ README · ⬜ Design mockup · ⬜ i18n · ⬜ Features · ⬜ Offline · ⬜ Hosted database · ⬜ Store deployment |
 | 🧭 Drive | ⬜ Market analysis · ⬜ Product review · ⬜ Technical review · ⬜ Business plan · ⬜ Launch plan · ⬜ Financial forecast · ⬜ Pitch deck |
 | 📚 Docs | ⬜ README · ⬜ Setup · ⬜ Architecture · ⬜ Linear · ⬜ License · ⬜ Legal notice · ⬜ Privacy policy · ⬜ Terms · ⬜ Cookie policy |
-| 🎨 Design | ⬜ Mockups · ⬜ Tokens · ⬜ UI kit · ⬜ Design system · ⬜ Responsive · ⬜ Theming · ⬜ Animations |
-| 🌍 Diversity | ⬜ A11y · ⬜ i18n · ⬜ RTL · ⬜ Local formats · ⬜ Reduced motion · ⬜ Low connection |
-| 🛠️ Develop | ⬜ Features · ⬜ Scheduled · ⬜ Lint & types · ⬜ Debug · ⬜ Unit · ⬜ Integration · ⬜ E2E · ⬜ Coverage |
-| ✨ Differentiate | ⬜ Performance · ⬜ Refactoring · ⬜ SEO · ⬜ AI features · ⬜ Offline · ⬜ Lite version |
-| 🗄️ Database | ⬜ Schema · ⬜ Migrations · ⬜ Seeds · ⬜ Access rules · ⬜ Hosted · ⬜ Populate |
-| 🚀 Deploy | ⬜ Build · ⬜ CI · ⬜ Hosting · ⬜ Domain · ⬜ Monitoring · ⬜ Stores |
+| 🎨 Design | ⬜ User flow · ⬜ Mockups · ⬜ Tokens · ⬜ Design system · ⬜ Empty states · ⬜ Responsive · ⬜ Theming · ⬜ Animations · ⬜ Store visuals |
+| 🌍 Diversity | ⬜ A11y · ⬜ i18n · ⬜ RTL · ⬜ Local formats · ⬜ Large text · ⬜ Reduced motion · ⬜ Old devices · ⬜ Low connection |
+| 🛠️ Develop | ⬜ Features · ⬜ Scheduled · ⬜ Lint & types · ⬜ Debug · ⬜ Unit · ⬜ Integration · ⬜ E2E · ⬜ Coverage · ⬜ Security · ⬜ Updates |
+| ✨ Differentiate | ⬜ Performance · ⬜ Refactoring · ⬜ SEO · ⬜ AI features · ⬜ Offline · ⬜ Lite version · ⬜ Shortcuts · ⬜ Newsletter |
+| 🗄️ Database | ⬜ Schema · ⬜ Migrations · ⬜ Seeds · ⬜ Database rules · ⬜ Hosted · ⬜ Populate · ⬜ Backups · ⬜ Export & delete |
+| 🚀 Deploy | ⬜ Build · ⬜ CI · ⬜ Hosting · ⬜ Domain · ⬜ Monitoring · ⬜ Stores · ⬜ Rollback · ⬜ Status · ⬜ Feedback · ⬜ Maintenance |
 
 _Updated on (date)._
 ```
